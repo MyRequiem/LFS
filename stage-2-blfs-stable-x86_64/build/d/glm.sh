@@ -18,7 +18,8 @@ source "${ROOT}/unpack_source_archive.sh" "${PRGNAME}" || exit 1
 TMP_DIR="${BUILD_DIR}/package-${PRGNAME}-${VERSION}"
 mkdir -pv "${TMP_DIR}/usr/include"
 
-# пакет содержит только заголовочные файлы, поэтому просто скопируем их
+# Пакет содержит только заголовочные файлы, поэтому просто скопируем их в
+# /usr/include
 rm -f glm/CMakeLists.txt
 cp -r glm "${TMP_DIR}/usr/include/"
 

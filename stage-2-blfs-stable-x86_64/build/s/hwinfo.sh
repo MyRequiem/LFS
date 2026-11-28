@@ -20,20 +20,20 @@ TMP_DIR="${BUILD_DIR}/package-${PRGNAME}-${VERSION}"
 MANDIR="/usr/share/man"
 mkdir -pv "${TMP_DIR}${MANDIR}/"{man1,man8}
 
-# исправим CFLAGS
+# Исправим CFLAGS
 sed -i "s/?= -O2/?= -O2 -fPIC/" Makefile.common || exit 1
 
-# отключаем генерацию файлов changelog и VERSION
+# Отключаем генерацию файлов changelog и VERSION
 chmod -x ./git2log
 echo "${VERSION}" > VERSION
 
-# собираем в один поток
+# Собираем в один поток.
 make -j1 LIBDIR=/usr/lib                              || exit 1
 make -j1 LIBDIR=/usr/lib install DESTDIR="${TMP_DIR}" || exit 1
 
 rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}
 
-# man-страницы
+# Man-страницы.
 install -m 644 "doc/${PRGNAME}.8" "${TMP_DIR}${MANDIR}/man8/"
 install -m 644 doc/*.1            "${TMP_DIR}${MANDIR}/man1/"
 

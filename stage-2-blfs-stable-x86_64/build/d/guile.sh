@@ -11,8 +11,7 @@ PRGNAME="guile"
 # Required:    gc
 #              libunistring
 # Recommended: no
-# Optional:    emacs
-#              gdb
+# Optional:    no
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                  || exit 1

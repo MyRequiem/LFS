@@ -7,11 +7,10 @@ PRGNAME="libmypaint"
 # смешивание красок и моделирование холста. Он используется сторонними
 # графическими редакторами (например, MyPaint, GIMP) для рисования.
 
-# Required:    json-c
+# Required:    intltool
+#              json-c
 # Recommended: glib
-# Optional:    doxygen          (для создания XML документации)
-#              gegl             (только версии 0.3.xx) https://download.gimp.org/pub/gegl/0.3/
-#              gperftools       (https://github.com/gperftools/gperftools)
+# Optional:    no
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                  || exit 1

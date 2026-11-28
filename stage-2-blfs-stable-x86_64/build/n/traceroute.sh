@@ -28,7 +28,7 @@ ln -sv -f traceroute   "${TMP_DIR}/usr/bin/traceroute6"
 ln -sv -f traceroute.8 "${TMP_DIR}${MAN_PAGE}/traceroute6.8"
 
 # Этот пакет перезаписывает утилиту traceroute, установленную в LFS с пакетом
-# inetutils. Данная версия более мощная и имеет многие дополнительные опции:
+# inetutils. Данная версия более мощная и имеет многие дополнительные опции.
 rm -f /usr/bin/traceroute
 rm -f /usr/share/man/man1/traceroute.1
 

@@ -8,14 +8,12 @@ PRGNAME="maim"
 # захватывать регионы экрана, выделенные с помощью утилиты slop.
 
 # Required:    cmake
-#              glm
+#              slop
 #              imlib2
 #              libpng
 #              libwebp
 #              libjpeg-turbo
 #              xorgproto
-#              xorg-libraries
-#              slop
 # Recommended: no
 # Optional:    no
 

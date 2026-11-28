@@ -8,14 +8,14 @@ if [ "$(id -u)" = "0" ]; then
     exit 1
 fi
 
-# check npm command
+# Check npm command.
 if ! command -v npm 1>/dev/null; then
     echo "npm: command not found"
     echo "You need to install nodejs package"
     exit 1
 fi
 
-# check param (node module name)
+# Check param (node module name).
 # shellcheck disable=SC3010
 if [[ -z "${MODULE}" || "${MODULE}" = "--help" || "${MODULE}" = "-h" ]]; then
     echo "Usage: ./${SCRIPT_NAME} <module_name>"
@@ -70,5 +70,5 @@ echo "# Download:  ${DOWNLOAD}" | sudo tee -a "${VLP}" 1>/dev/null
 echo "#"                        | sudo tee -a "${VLP}" 1>/dev/null
 
 find . | cut -d . -f 2- | sort | sudo tee -a "${VLP}" 1>/dev/null
-# удалим пустые строки
+# Remove empty lines.
 sudo sed -i '/^$/d' "${VLP}"

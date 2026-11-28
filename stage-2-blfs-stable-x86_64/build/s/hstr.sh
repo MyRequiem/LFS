@@ -19,7 +19,7 @@ source "${ROOT}/unpack_source_archive.sh" "${PRGNAME}" || exit 1
 TMP_DIR="${BUILD_DIR}/package-${PRGNAME}-${VERSION}"
 mkdir -pv "${TMP_DIR}"
 
-# исправим пути к заголовкам ncurses
+# Исправим путь к заголовкам ncurses.
 #    #include <ncursesw/curses.h> -> #include <curses.h>
 sed 's/ncursesw\///' -i src/include/hstr.h        || exit 1
 sed 's/ncursesw\///' -i src/include/hstr_curses.h || exit 1
@@ -38,7 +38,7 @@ make install DESTDIR="${TMP_DIR}"
 
 rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}
 
-# ссылка в /usr/bin
+# Ссылка в /usr/bin
 #    hh -> hstr
 ln -svf ${PRGNAME} "${TMP_DIR}/usr/bin/hh"
 

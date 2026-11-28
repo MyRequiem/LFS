@@ -17,21 +17,14 @@ ARCH_NAME="ImageMagick"
 #              curl
 #              ffmpeg
 #              fftw
-#              sane
 #              wget
 #              xdg-utils
 #              xterm
-#              dmalloc                          (https://dmalloc.com/)
-#              electric-fence                   (https://linux.softpedia.com/get/Programming/Debuggers/Electric-Fence-3305.shtml/)
-#              gnupg или pgp                    (https://www.openpgp.org/about/)
-#              profiles                         (https://imagemagick.org/archive/delegates/)
+#              gnupg
 #              --- Графические библиотеки ---
 #              jasper
 #              lcms2
-#              libgxps
-#              libheif
 #              libjpeg-turbo
-#              libjxl
 #              libpng
 #              libraw
 #              librsvg
@@ -39,36 +32,9 @@ ARCH_NAME="ImageMagick"
 #              libwebp
 #              openjpeg
 #              pango
-#              djvulibre                        (https://djvu.sourceforge.net/)
-#              libfpx                           (https://imagemagick.org/archive/delegates/)
-#              flif                             (https://github.com/FLIF-hub/FLIF/releases)
-#              jbig-kit                         (https://www.cl.cam.ac.uk/~mgk25/jbigkit/)
-#              libraqm                          (https://github.com/HOST-Oman/libraqm/)
-#              liquid-rescale                   (https://liblqr.wikidot.com/en:download-page)
-#              openexr                          (https://www.openexr.com/)
-#              ralcgm                           (http://www.agocg.ac.uk/train/cgm/ralcgm.htm)
 #              --- Графические утилиты ---
 #              dejavu-fonts-ttf
-#              ghostscript
 #              gimp
-#              graphviz
-#              inkscape
-#              blender                          (https://www.blender.org/)
-#              corefonts                        (https://corefonts.sourceforge.net/)
-#              ghostpcl                         (https://ghostscript.com/releases/gpcldnld.html)
-#              gnuplot                          (http://www.gnuplot.info/)
-#              pov-ray                          (https://www.povray.org/)
-#              radiance                         (https://www.radiance-online.org/)
-#              --- Инструменты преобразования (конвертеры) ---
-#              enscript
-#              potrace
-#              texlive или install-tl-unx
-#              autotrace                        (https://autotrace.sourceforge.net/)
-#              geoexpress                       (https://www.extensis.com/)
-#              hp2xx                            (https://www.gnu.org/software/hp2xx/)
-#              libwmf                           (https://wvware.sourceforge.net/)
-#              uniconvertor                     (https://sk1project.net/uc2/)
-#              utah-raster-toolkit              (https://www.cs.utah.edu/gdc/projects/urt/)
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh" || exit 1
@@ -101,10 +67,10 @@ mkdir -pv "${TMP_DIR}"
     --prefix=/usr     \
     --sysconfdir=/etc \
     --enable-hdri     \
-    --with-rsvg       \
     --with-modules    \
     --with-perl       \
-    --disable-static || exit 1
+    --disable-static  \
+    --with-rsvg || exit 1
 
 make || exit 1
 # make check
@@ -113,7 +79,7 @@ make DOCUMENTATION_PATH="/usr/share/doc/${PRGNAME}-${VERSION}" \
 
 rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}
 
-# удалим perllocal.pod и другие служебные файлы, которые не нужно устанавливать
+# Удалим perllocal.pod и другие служебные файлы, которые не нужно устанавливать.
 find "${TMP_DIR}" \
     \( -name perllocal.pod -o -name ".packlist" -o -name "*.bs" \) \
     -exec rm {} \+
@@ -133,7 +99,7 @@ cat << EOF > "/var/log/packages/${PRGNAME}-${VERSION}"
 # Perl and C++ are also available.
 #
 # Home page: https://${PRGNAME}.org/
-# Download:  https://www.${PRGNAME}.org/archive/releases/${ARCH_NAME}-${ARCH_VERSION}.tar.xz
+# Download:  https://github.com/${ARCH_NAME}/${ARCH_NAME}/releases/download/${ARCH_VERSION}/${ARCH_NAME}-${ARCH_VERSION}.tar.xz
 #
 EOF
 

@@ -20,34 +20,17 @@ PRGNAME="gimp"
 #              lcms2
 #              mypaint-brushes
 #              poppler              (собранный с poppler-date)
-# Recommended: graphviz
-#              ghostscript
-#              iso-codes
+# Recommended: iso-codes
 #              libgudev
 #              python3-pygobject3
 #              xdg-utils
 # Optional:    aalib
 #              alsa-lib
-#              python3-gi-docgen
-#              gjs
-#              libheif
-#              libjxl
 #              libmng
 #              libunwind
 #              libwebp
 #              lua
 #              openjpeg
-#              cfitsio              (https://github.com/HEASARC/cfitsio)
-#              libbacktrace         (https://github.com/ianlancetaylor/libbacktrace)
-#              libiff               (https://github.com/svanderburg/libiff)
-#              libilbm              (https://github.com/svanderburg/libilbm)
-#              libwmf               (https://wvware.sourceforge.net/libwmf.html)
-#              openexr              (https://www.openexr.com/)
-#              qoi                  (https://github.com/phoboslab/qoi)
-#              --- для создания справочной системы ---
-#              dblatex              (https://dblatex.sourceforge.net/)
-#              pngnq                (https://pngnq.sourceforge.net/)
-#              pngcrush             (https://pmt.sourceforge.io/pngcrush/)
 
 ### Конфиги:
 # /etc/gimp/3.x/*
@@ -61,13 +44,13 @@ mkdir -pv "${TMP_DIR}"
 
 # При обновлении с предыдущей версии удалим некоторые файлы и каталоги из
 # старой установки, иначе система сборки может ошибочно их подобрать, что
-# приведет к сбою
+# приведет к сбою.
 rm -rf /usr/{lib,share}/gimp/3.0
 rm -f  /usr/share/gir-1.0/Gimp-3.0.gir
 rm -f  /usr/lib/girepository-1.0/Gimp-3.0.typelib
 rm -f  /usr/lib/libgimp*-3.0.so*
 
-# исправим сборку с  gexiv2 >=0.16.0
+# Исправим сборку с  gexiv2 >=0.16.0
 MAC_OS="build/macos/patches"
 patch --verbose -Np1 -i \
     "${MAC_OS}/0001-build-macos-Do-not-require-gexiv2-0.14-on-homebrew.patch" \

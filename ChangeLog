@@ -1,4 +1,26 @@
+[28.11.2026]
+* BLFS: Upgraded the conky package from 1.24.2 to 1.26.3.
+* BLFS: Upgraded the openoffice package from 4.1.16 to 4.1.17.
+* BLFS: Upgraded the hwinfo package from 25.4 to 26.0.
+* BLFS: Upgraded the hstr package from 3.2 to 3.3.
+* BLFS: Upgraded the imagemagick package from 7.1.2_13 to 7.1.2_36.
+* BLFS: Upgraded the gimp package from 3.2.4 to 3.2.8.
+[27.11.2026]
+* BLFS: Added the package intltool (v0.51.0).
+* BLFS: Upgraded the gegl package from 0.4.70 to 0.4.72.
+* BLFS: Upgraded the babl package from 0.1.126 to 0.1.128.
+* BLFS: Upgraded the poppler package from 26.06.0 to 26.11.0.
+* BLFS: Upgraded the gpgmepp package from 2.0.0 to 2.2.0.
+* BLFS: Upgraded the exim package from 4.99.1 to 4.100.2.
+[23.11.2026]
+* BLFS: Upgraded the usbutils package from 019 to 020.
+* BLFS: Upgraded the jq package from 1.8.1 to 1.8.2.
+* BLFS: Removed the flameshot package.
+* BLFS: Removed the md4c package.
+* BLFS: Upgraded the openjdk package from 25.0.2_b10_lts to 25.0.5.1_b2_lts.
+* BLFS: Upgraded the nodejs package from 24.16.0 to 26.13.1.
 [22.11.2026]
+* BLFS: Upgraded the c-ares package from 1.34.6 to 1.34.9.
 * BLFS: Upgraded the python3-build package from 1.5.0 to 1.6.1.
 * BLFS: Upgraded the python3-importlib-metadata package from 9.0.0 to 10.2.0.
 * BLFS: Added the package python3-lazy-importer (v0.1.0).

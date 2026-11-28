@@ -5,12 +5,11 @@ PRGNAME="cpio"
 ### cpio (backup and archiving utility)
 # Традиционный системный инструмент для создания файловых архивов и копирования
 # файлов в специальные архивные хранилища. Он активно используется при создании
-# загрузочных образов системы. Пакет также включает mt - программу управления
-# накопителем на магнитной ленте.
+# загрузочных образов системы.
 
 # Required:    no
 # Recommended: no
-# Optional:    texlive или install-tl-unx
+# Optional:    no
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                  || exit 1
@@ -19,20 +18,19 @@ source "${ROOT}/unpack_source_archive.sh" "${PRGNAME}" || exit 1
 TMP_DIR="${BUILD_DIR}/package-${PRGNAME}-${VERSION}"
 mkdir -pv "${TMP_DIR}"
 
-# обходим проблему сборки с gcc-15
+# Обходим проблему сборки с gcc >=15
 sed -e "/^extern int (\*xstat)/s/()/(const char * restrict,  struct stat * restrict)/" \
     -i src/extern.h || exit 1
 
 sed -e "/^int (\*xstat)/s/()/(const char * restrict,  struct stat * restrict)/" \
     -i src/global.c || exit 1
 
-# собираем утилиту mt
-#    --enable-mt
-# запрещаем сборку программы rmt, так как она уже установлена с пакетом tar
+# Запрещаем сборку программы rmt, так как она уже установлена с пакетом tar.
+# Указываем существующую версию.
 #    --with-rmt=/usr/libexec/rmt
 ./configure       \
     --prefix=/usr \
-    --enable-mt   \
+    --disable-nls \
     --with-rmt=/usr/libexec/rmt || exit 1
 
 make || exit 1

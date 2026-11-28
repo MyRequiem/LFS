@@ -22,10 +22,10 @@ mkdir build
 cd build || exit 1
 
 cmake .. \
-    -DCMAKE_INSTALL_PREFIX=/usr || exit 1
+    -D CMAKE_INSTALL_PREFIX=/usr || exit 1
 
 make || exit 1
-# пакет не имеет набора тестов
+# Пакет не имеет набора тестов.
 make install DESTDIR="${TMP_DIR}"
 
 rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}
@@ -39,7 +39,7 @@ cat << EOF > "/var/log/packages/${PRGNAME}-${VERSION}"
 # Package: ${PRGNAME} (C library for asynchronous DNS requests)
 #
 # c-ares is a C library that performs DNS requests and name resolves
-# asynchronously
+# asynchronously.
 #
 # Home page: https://github.com/${PRGNAME}/${PRGNAME}/
 # Download:  https://github.com/${PRGNAME}/${PRGNAME}/releases/download/v${VERSION}/${PRGNAME}-${VERSION}.tar.gz
