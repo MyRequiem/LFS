@@ -11,8 +11,7 @@ PRGNAME="feh"
 #              imlib2           (собранный с giflib для тестов)
 # Recommended: curl
 #              noto-fonts-ttf
-# Optional:    libexif
-#              --- runtime ---
+# Optional:    --- runtime ---
 #              libjpeg-turbo
 #              imagemagick
 

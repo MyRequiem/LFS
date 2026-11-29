@@ -20,7 +20,7 @@ PRGNAME="polkit"
 #              libxslt
 #              docbook-xml
 #              docbook-xsl
-# Optional:    lxqt-policykit
+# Optional:    no
 
 ### Конфигурация ядра
 #    CONFIG_NAMESPACES=y
