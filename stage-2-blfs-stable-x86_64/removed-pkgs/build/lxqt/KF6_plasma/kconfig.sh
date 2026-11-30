@@ -1,16 +1,14 @@
 #! /bin/bash
 
-PRGNAME="kwindowsystem"
+PRGNAME="kconfig"
 
-### kwindowsystem (windowing system high level API)
-# Важный системный модуль KDE, который предоставляет программам единый
-# интерфейс для управления окнами на экране. Он сглаживает различия в работе
-# графических серверов X11 и Wayland.
+### kconfig (access to configuration files)
+# Сервисный компонент для удобной работы с файлами настроек в программной среде
+# KDE. Он обеспечивает автоматическое сохранение, чтение и обновление
+# конфигураций пользовательских приложений.
 
 # Required:    extra-cmake-modules
-#              plasma-wayland-protocols
 #              qt6
-#              xorg-libraries
 # Recommended: no
 # Optional:    no
 
@@ -29,11 +27,13 @@ mkdir -pv "${TMP_DIR}"
 mkdir build
 cd build || exit 1
 
-cmake ..                         \
-    -D CMAKE_INSTALL_PREFIX=/usr \
-    -D CMAKE_BUILD_TYPE=Release  \
-    -D BUILD_TESTING=OFF         \
-    -W no-dev || exit 1
+cmake ..                                \
+    -D CMAKE_INSTALL_PREFIX=/usr        \
+    -D CMAKE_BUILD_TYPE=Release         \
+    -D CMAKE_INSTALL_LIBEXECDIR=libexec \
+    -D KDE_INSTALL_USE_QT_SYS_PATHS=ON  \
+    -D BUILD_TESTING=OFF                \
+    -W no-author || exit 1
 
 make || exit 1
 # пакет не имеет набора тестов
@@ -48,11 +48,9 @@ source "${ROOT}/clean-locales.sh"  || exit 1
 
 MAJ_VERSION="$(echo "${VERSION}" | cut -d . -f 1,2)"
 cat << EOF > "/var/log/packages/${PRGNAME}-${VERSION}"
-# Package: ${PRGNAME} (windowing system high level API)
+# Package: ${PRGNAME} (access to configuration files)
 #
-# The kwindowsystem provides information about, and allows interaction with,
-# the windowing system. It provides a high level API that is windowing system
-# independent and has platform specific implementations.
+# The kconfig package provides access to configuration files
 #
 # Home page: https://kde.org/
 # Download:  https://download.kde.org/stable/frameworks/${MAJ_VERSION}/${PRGNAME}-${VERSION}.tar.xz

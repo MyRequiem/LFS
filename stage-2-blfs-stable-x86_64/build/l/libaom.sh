@@ -10,7 +10,7 @@ PRGNAME="libaom"
 
 # Required:    cmake
 # Recommended: yasm или nasm
-# Optional:    doxygen
+# Optional:    no
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                  || exit 1
@@ -19,25 +19,28 @@ source "${ROOT}/unpack_source_archive.sh" "${PRGNAME}" || exit 1
 TMP_DIR="${BUILD_DIR}/package-${PRGNAME}-${VERSION}"
 mkdir -pv "${TMP_DIR}"
 
+# Запретим установку статических библиотек.
+sed -i 's/aom aom_static/aom/' cmake/aom_install.cmake || exit 1
+
 mkdir aom-build
 cd aom-build || exit 1
 
-cmake                            \
+cmake ..                         \
     -D CMAKE_INSTALL_PREFIX=/usr \
     -D CMAKE_BUILD_TYPE=Release  \
     -D BUILD_SHARED_LIBS=1       \
     -D ENABLE_DOCS=no            \
     -D ENABLE_NASM=yes           \
-    -G Ninja .. || exit 1
+    -G Ninja || exit 1
 
 ninja || exit 1
-# пакет не имеет набора тестов
+
+# Тесты требуют сеть интернет и занимают очень много времени.
+# ninja runtests
+
 DESTDIR="${TMP_DIR}" ninja install
 
 rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}
-
-# удалим статическую библиотеку
-rm -fv "${TMP_DIR}/usr/lib/libaom.a"
 
 source "${ROOT}/stripping.sh"      || exit 1
 source "${ROOT}/update-info-db.sh" || exit 1

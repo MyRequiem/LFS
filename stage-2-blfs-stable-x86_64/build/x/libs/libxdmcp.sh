@@ -12,9 +12,7 @@ ARCH_NAME="libXdmcp"
 # Recommended: no
 # Optional:    --- для сборки документации ---
 #              xmlto
-#              fop
 #              libxslt
-#              xorg-sgml-doctools  (https://gitlab.freedesktop.org/xorg/doc/xorg-sgml-doctools)
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                    || exit 1
@@ -33,7 +31,7 @@ make || exit 1
 # make check
 make install DESTDIR="${TMP_DIR}"
 
-rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help}
+rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}
 
 source "${ROOT}/stripping.sh"      || exit 1
 source "${ROOT}/update-info-db.sh" || exit 1

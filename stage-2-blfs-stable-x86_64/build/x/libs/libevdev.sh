@@ -9,9 +9,7 @@ PRGNAME="libevdev"
 
 # Required:    no
 # Recommended: no
-# Optional:    doxygen
-#              valgrind
-#              check        (для тестов) https://libcheck.github.io/check/
+# Optional:    no
 
 ### Конфигурация ядра
 #    CONFIG_INPUT=y
@@ -39,11 +37,7 @@ meson setup ..                \
 
 ninja || exit 1
 
-# Для тестов обязательно должен быть установлен пакет check и они должны
-# запускаться графическом окружении. В некоторых системах тесты могут вызвать
-# жесткую блокировку, что потребует перезагрузки машины. На ноутбуках система
-# перейдет в спящий режим, и ее необходимо разбудить, чтобы завершить тестовые
-# наборы.
+# Для тестов требуется пакет check.
 # ninja test
 
 DESTDIR="${TMP_DIR}" ninja install

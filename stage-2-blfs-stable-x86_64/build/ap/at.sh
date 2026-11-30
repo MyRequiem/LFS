@@ -8,7 +8,7 @@ PRGNAME="at"
 # автоматизации отложенных задач. Пакет требуется для соответствия LSB (Linux
 # Standards Base).
 
-# Required:    MTA (dovecot или exim или postfix или sendmail)
+# Required:    exim
 # Recommended: no
 # Optional:    linux-pam
 
@@ -38,8 +38,8 @@ TMP_DIR="${BUILD_DIR}/package-${PRGNAME}-${VERSION}"
 DOCS="/usr/share/doc/${PRGNAME}-${VERSION}"
 mkdir -pv "${TMP_DIR}"{/etc/pam.d,"${DOCS}"}
 
-# перед сборкой пакета должны существовать группа и пользователь atd, который
-# будет запускать демон atd
+# Перед сборкой пакета должны существовать группа и пользователь atd, который
+# будет запускать демон.
 ! grep -qE "^atd:" /etc/group  && \
     groupadd -g 17 atd
 
@@ -57,14 +57,14 @@ mkdir -pv "${TMP_DIR}"{/etc/pam.d,"${DOCS}"}
     --with-atspool=/var/spool/atspool \
     SENDMAIL=/usr/sbin/sendmail || exit 1
 
-# пакет "не любит" сборку в несколько потоков
+# Пакет "не любит" сборку в несколько потоков.
 make -j1 || exit 1
 # make test
 make install docdir="${DOCS}" atdocdir="${DOCS}" DESTDIR="${TMP_DIR}"
 
 rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}
 
-# скрипт /etc/init.d/atd для запуска демона atd при старте системы
+# Скрипт /etc/init.d/atd для запуска демона atd при старте системы.
 (
     cd /root/src/lfs/blfs-bootscripts || exit 1
     make install-atd DESTDIR="${TMP_DIR}"

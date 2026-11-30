@@ -9,7 +9,6 @@ PRGNAME="libmpeg2"
 # Required:    no
 # Recommended: no
 # Optional:    Graphical Environments
-#              sdl12-compat             (https://github.com/libsdl-org/sdl12-compat)
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                  || exit 1
@@ -18,7 +17,7 @@ source "${ROOT}/unpack_source_archive.sh" "${PRGNAME}" || exit 1
 TMP_DIR="${BUILD_DIR}/package-${PRGNAME}-${VERSION}"
 mkdir -pv "${TMP_DIR}"
 
-# устраним проблему сборки с GCC >=15.0
+# Устраним проблему сборки с GCC >=15.0
 sed -i 's/static const/static/' "${PRGNAME}/idct_mmx.c" || exit 1
 
 ./configure         \

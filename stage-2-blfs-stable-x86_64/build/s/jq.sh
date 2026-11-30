@@ -8,7 +8,7 @@ PRGNAME="jq"
 # извлекать нужную информацию из сложных файлов. Его можно сравнить с sed, awk
 # и grep, но для JSON.
 
-# Required:    oniguruma    (https://github.com/kkos/oniguruma)
+# Required:    oniguruma
 # Recommended: no
 # Optional:    no
 

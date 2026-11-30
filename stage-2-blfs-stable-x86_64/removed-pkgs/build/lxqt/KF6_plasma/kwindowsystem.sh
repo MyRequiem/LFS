@@ -1,15 +1,15 @@
 #! /bin/bash
 
-PRGNAME="kidletime"
+PRGNAME="kwindowsystem"
 
-### kidletime (report the idle time of users and system)
-# Системный модуль, который незаметно отслеживает время бездействия
-# пользователя за компьютером. Он используется операционной системой для
-# своевременного тушения экрана или перехода в спящий режим.
+### kwindowsystem (windowing system high level API)
+# Важный системный модуль KDE, который предоставляет программам единый
+# интерфейс для управления окнами на экране. Он сглаживает различия в работе
+# графических серверов X11 и Wayland.
 
 # Required:    extra-cmake-modules
-#              plasma-wayland-protocols
 #              qt6
+#              xorg-libraries
 # Recommended: no
 # Optional:    no
 
@@ -28,13 +28,11 @@ mkdir -pv "${TMP_DIR}"
 mkdir build
 cd build || exit 1
 
-cmake ..                                \
-    -D CMAKE_INSTALL_PREFIX=/usr        \
-    -D CMAKE_BUILD_TYPE=Release         \
-    -D CMAKE_INSTALL_LIBEXECDIR=libexec \
-    -D KDE_INSTALL_USE_QT_SYS_PATHS=ON  \
-    -D BUILD_TESTING=OFF                \
-    -W no-dev || exit 1
+cmake ..                         \
+    -D CMAKE_INSTALL_PREFIX=/usr \
+    -D CMAKE_BUILD_TYPE=Release  \
+    -D BUILD_TESTING=OFF         \
+    -W no-author || exit 1
 
 make || exit 1
 # пакет не имеет набора тестов
@@ -49,12 +47,11 @@ source "${ROOT}/clean-locales.sh"  || exit 1
 
 MAJ_VERSION="$(echo "${VERSION}" | cut -d . -f 1,2)"
 cat << EOF > "/var/log/packages/${PRGNAME}-${VERSION}"
-# Package: ${PRGNAME} (report the idle time of users and system)
+# Package: ${PRGNAME} (windowing system high level API)
 #
-# KIdleTime is used to report the idle time of users and the system. It is
-# useful not only for determining the current idle time of the PC, but also for
-# getting notified upon idle time events, such as custom timeouts or user
-# activity
+# The kwindowsystem provides information about, and allows interaction with,
+# the windowing system. It provides a high level API that is windowing system
+# independent and has platform specific implementations.
 #
 # Home page: https://kde.org/
 # Download:  https://download.kde.org/stable/frameworks/${MAJ_VERSION}/${PRGNAME}-${VERSION}.tar.xz

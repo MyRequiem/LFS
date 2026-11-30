@@ -3,105 +3,51 @@
 ###***###
 
 7zip                                    imagemagick
-Graphical Environments                  openssh, libmpeg2, rxvt-unicode, numlockx, vim, ffmpeg, vlc, exim, openbox
+Graphical Environments                  openssh, libmpeg2, rxvt-unicode, numlockx, vim, ffmpeg, vlc, exim
 aalib                                   gst-plugins-good, vlc, gimp
 abseil-cpp                              protobuf
-accesskit-c                             gtk4
-acpid                                   xorg-server
-adns                                    gnupg
 adobe-source-code-pro-font-otf
 adwaita-icon-theme                      gtk+3, gtk4
-afs                                     sudo
 ag
-alsa-lib                                libsndfile, libsamplerate, pulseaudio, sdl3, mpg123, v4l-utils, gst-plugins-base, qt5-components, qt6, fltk, alsa-plugins, alsa-utils, alsa-tools, ffmpeg, mpv, vlc, qemu, openjdk, gimp, pipewire
-alsa-oss                                gst-plugins-good
+alsa-lib                                libsndfile, libsamplerate, pulseaudio, sdl3, mpg123, v4l-utils, gst-plugins-base, qt5-components, qt6, fltk, alsa-plugins, alsa-utils, alsa-tools, ffmpeg, mpv, vlc, qemu, openjdk, gimp
 alsa-plugins
 alsa-tools
 alsa-utils
 android-tools
-apache-ant                              docbook-xsl
-apache-httpd                            curl, git, libsoup2, libsoup3
 appstream                               libadwaita, gimp
 archivemount                            vifm
-aribb24                                 vlc
-assimp                                  qt6
 at
 at-spi2-core                            gtk+3, qt5-components, atkmm22
 atkmm22                                 gtkmm3
-atmolight                               vlc
-audit-userspace                         elogind
-autogen                                 gnutls, ntp
-autotrace                               imagemagick
-avahi                                   pulseaudio, gtk4, cups, vlc, pipewire
 babl                                    gegl
-bash-completion                         elogind, bubblewrap, gstreamer
-bellagio-openmax                        mesa
-berkeley-db                             linux-pam, cyrus-sasl, ruby, python3
-bibtex
+bash-completion                         elogind, gstreamer
 bind-utils                              mit-kerberos-v5
-bindfs                                  glib
-blender                                 imagemagick
-bluez                                   pulseaudio, gst-plugins-bad, qt6, python3, qemu, pipewire
 boost                                   highlight, libsigc++2, libsigc++3, cairomm114, cairomm118, swig, poppler
-bpf-utils                               iptables
 brave-origin
-breathe                                 wireplumber
 brotli                                  gnutls, curl, freetype, libsoup2, libsoup3, exiv2, nodejs
-bs2b                                    gst-plugins-bad
-btrfs-progs                             lvm2
-bubblewrap                              fontconfig, xdg-desktop-portal
 bumblebee-status
 c-ares                                  curl, nghttp2, nodejs
-c2man                                   fribidi
-cairo                                   glib, harfbuzz, pango, librsvg, libdrm, python3-pycairo, gst-plugins-good, cairomm114, cairomm118, i3, poppler, gegl, conky
-cairo-5c                                xorg-applications
+cairo                                   glib, harfbuzz, pango, librsvg, libdrm, python3-pycairo, gst-plugins-good, cairomm114, cairomm118, i3, poppler, gegl
 cairomm114                              pangomm24
 cairomm118                              pangomm25
-capstone                                qemu
 cargo-c                                 librsvg
 cbindgen                                mesa
-ccache                                  openjdk
-cdparanoia-III                          gst-plugins-base
-ceph                                    qemu
-cfitsio                                 gimp
-check                                   pulseaudio, libevdev, libinput, libfyaml
-chromaprint                             gst-plugins-bad
-chronyd                                 dhcpcd
 clipmenu                                dmenu
 clipnotify                              clipmenu
-clisp
-cmake                                   libssh2, llvm, json-c, libjpeg-turbo, rustc, graphite2, libdrm, libtiff, vulkan-headers, vulkan-loader, spirv-headers, spirv-tools, glslang, freeglut, sdl3, sdl2-compat, x265, brotli, libaom, glslc, utfcpp, taglib, faad2, double-conversion, jasper, abseil-cpp, protobuf, extra-cmake-modules, openjpeg, libptytty, libyajl, cxxopts, exiv2, uchardet, fmt, android-tools, fast-float, simdutf, c-ares, slop, maim, md4c, gpgmepp, poppler, rpm, conky, tint2, polkit-qt, muparser, lxqt-build-tools, libdbusmenu-lxqt, libqtxdg, libfm-qt
-cmocka                                  gnutls, mit-kerberos-v5
-colord                                  gtk+3, gtk4, cups
-conky
-corefonts                               imagemagick
-cpdb                                    gtk4
+cmake                                   libssh2, llvm, json-c, libjpeg-turbo, rustc, graphite2, libtiff, libdrm, spirv-headers, spirv-tools, vulkan-headers, vulkan-loader, glslang, freeglut, sdl3, sdl2-compat, x265, brotli, libaom, glslc, utfcpp, taglib, faad2, double-conversion, jasper, abseil-cpp, protobuf, extra-cmake-modules, openjpeg, libptytty, libyajl, cxxopts, exiv2, uchardet, fmt, android-tools, fast-float, simdutf, c-ares, slop, maim, gpgmepp, poppler, rpm
 cpio                                    openjdk, openoffice
-cppdap                                  cmake
-cppunit                                 taglib
 cracklib                                libpwquality, mit-kerberos-v5
-cranelift                               rustc
-cunit                                   libdrm
 cups                                    gtk+3, gtk4, qt5-components, qt6, google-chrome, zen-browser, brave-origin, openjdk, imagemagick
-cups-filters                            cups
-curl                                    gnupg, git, lnav, cmake, rustc, fontconfig, libvpx, libsoup2, libsoup3, gst-plugins-bad, feh, vim, appstream, exiv2, qemu, python3-pycurl, poppler, imagemagick, conky
+curl                                    gnupg, git, cmake, rustc, lnav, fontconfig, libvpx, libsoup2, libsoup3, feh, vim, appstream, exiv2, qemu, python3-pycurl, poppler, imagemagick
 cxxopts                                 pamixer
-cyrus-sasl                              openldap, spice, qemu, spice-gtk, gtk-vnc, exim
-daps                                    appstream
-datefudge                               gnutls
+cyrus-sasl                              openldap, spice, spice-gtk, qemu, gtk-vnc, exim
 dav1d                                   librsvg, ffmpeg, vlc
-daxctl                                  qemu
-dblatex                                 xmlto, git, graphite2, gtksourceview4, gimp
-dbus                                    wpa-supplicant, glib, dbus-glib, python3-dbus, elogind, at-spi2-core, vala, pulseaudio, qt5-components, qt6, gnome-keyring, xdg-utils, xorg-server, cups, vlc, pipewire, xdg-desktop-portal, openbox
+dbus                                    wpa-supplicant, glib, dbus-glib, python3-dbus, elogind, at-spi2-core, vala, pulseaudio, qt5-components, qt6, gnome-keyring, xdg-utils, xorg-server, cups, vlc
 dbus-glib
 dejavu-fonts-ttf                        xterm, imagemagick
 desktop-file-utils                      glib, fltk, vlc
 dhcpcd
 dialog                                  alsa-utils
-dirac                                   vlc
-djbfft                                  liba52
-djvulibre                               imagemagick
-dmalloc                                 cyrus-sasl, lame, imagemagick
 dmenu                                   clipmenu, password-store, i3
 dmidecode                               lm-sensors
 dnsmasq                                 libvirt
@@ -109,847 +55,374 @@ docbook-dsssl                           docbook-utils
 docbook-dtd3                            docbook-dsssl, docbook-utils
 docbook-dtd4                            docbook-dsssl
 docbook-utils                           libsigc++2, libsigc++3, fontconfig, flac, fcron, tunctl
-docbook-xml                             linux-pam, libxslt, glib, docbook-xsl, xmlto, itstool, libsigc++2, libsigc++3, elogind, polkit, libdrm, wayland, xdg-user-dirs, libsecret, i3
-docbook-xsl                             libxslt, glib, xmlto, elogind, polkit, libdrm, wayland, gtk+3, xdg-user-dirs, upower, libsecret, appstream
-docbook-xsl-ns                          linux-pam
-docbook2x                               git
-docker                                  libssh2, libfyaml
-doctest                                 fast-float
-dosfstools                              lvm2
-double-conversion                       qt5-components, qt6, flameshot
-dovecot                                 gnupg, sudo, fcron, at
-dovi-tool                               libplacebo
-doxygen                                 gnutls, libevent, libxml2, libusb, fuse3, popt, rsync, libyaml, llvm, icu, json-c, libsigc++2, libsigc++3, gpgme, libxcb, graphite2, dbus, ruby, libva, wayland, libepoxy, libxkbcommon, libvpx, alsa-lib, libvorbis, flac, opus, pulseaudio, libaom, v4l-utils, xcb-util, libevdev, libinput, jasper, fltk, imlib2, glibmm26, cairomm114, gtkmm3, glibmm28, cairomm118, gtkmm4, xorg-server, openjpeg, exiv2, ffmpeg, libmnl, libmypaint, libexif, pipewire, wireplumber, libdbusmenu-lxqt
-dssim                                   gst-plugins-bad
+docbook-xml                             linux-pam, libxslt, glib, docbook-xsl, xmlto, itstool, libsigc++2, libsigc++3, elogind, polkit, libdrm, xdg-user-dirs, libsecret, i3
+docbook-xsl                             libxslt, glib, xmlto, elogind, polkit, libdrm, gtk+3, xdg-user-dirs, upower, libsecret, appstream
+double-conversion                       qt5-components, qt6
 dtc                                     qemu
-dtrace                                  ruby
 duktape                                 polkit
-efl                                     pinentry
-electric-fence                          lame, imagemagick
-elinks                                  xmlto
-elogind                                 polkit, alsa-lib, pulseaudio, libei, xorg-server, appstream, qemu, wireplumber
-emacs                                   libidn, pinentry, desktop-file-utils, xterm, guile
-enscript                                imagemagick
-evince                                  gtk+3, gtk4
+elogind                                 polkit, alsa-lib, pulseaudio, xorg-server, appstream, qemu
 exim                                    gnupg, sudo, fcron, at
 exiv2                                   gexiv2
-extra-cmake-modules                     oxygen-icons, plasma-wayland-protocols, kwindowsystem, kconfig, solid, kidletime, kwayland, layer-shell-qt
-faac                                    gst-plugins-bad
-faad2                                   gst-plugins-bad, vlc
+extra-cmake-modules                     oxygen-icons
+faad2                                   vlc
 fast-float                              vte3
 fcron                                   git
-fdk-aac                                 gst-plugins-bad, ffmpeg, pipewire
-feh                                     openbox
-ffado                                   pipewire
-ffmpeg                                  qt6, alsa-plugins, mpv, vlc, gegl, imagemagick, pipewire
-ffms2                                   x264
+fdk-aac                                 ffmpeg
+feh
+ffmpeg                                  qt6, alsa-plugins, mpv, vlc, gegl, imagemagick
 fftw                                    libsamplerate, pulseaudio, alsa-utils, imagemagick
-fig2dev                                 gnupg
-firebird                                qt6
 flac                                    libsndfile, gst-plugins-good, vlc
-flameshot
-flatpak                                 xdg-desktop-portal
-flif                                    imagemagick
-flite                                   gst-plugins-bad, qt6, ffmpeg
 fltk                                    pinentry, alsa-tools
-fluidlite                               vlc
-fluidsynth                              gst-plugins-bad, vlc
 fmt                                     android-tools, vte3
 fontconfig                              xorg-libraries, cairo, pango, xorg-fonts, adobe-source-code-pro-font-otf, dejavu-fonts-ttf, freefont, liberation-fonts-ttf, noto-color-emoji-ttf, noto-fonts-ttf, opendesktop-fonts-ttf, libass, ffmpeg, vlc, poppler
-fop                                     linux-pam, xmlto, libsigc++2, libsigc++3, xorgproto, libxdmcp, xorg-libraries, xorg-server, gtksourceview4
 freefont
 freeglut                                libtiff, libwebp, jasper
-freerdp                                 vlc
-freetds                                 qt6
 freetype                                graphite2, harfbuzz, fontconfig, libass, ffmpeg, vlc
-frei0r                                  ffmpeg
 fribidi                                 pango, libass, ffmpeg, vlc
-fuse3                                   gnupg, glib, sshfs, archivemount, vifm, qemu, xdg-desktop-portal
-game-music-emu                          gst-plugins-bad, vlc
+fuse3                                   gnupg, glib, sshfs, archivemount, vifm, qemu
 gc                                      w3m, guile
 gcc                                     cmake
 gcr3                                    pinentry, gnome-keyring
 gcr4                                    pinentry
-gdb                                     python3-cython, openssh, glib, gcc, rustc, python3, guile
-gdk-pixbuf                              w3m, librsvg, gtk+3, gst-plugins-good, gtk4, rxvt-unicode, poppler, gegl, xdg-desktop-portal
-gegl                                    libmypaint, gimp
-geoclue                                 xdg-desktop-portal
-geoexpress                              imagemagick
+gdk-pixbuf                              w3m, librsvg, gtk+3, gst-plugins-good, gtk4, rxvt-unicode, poppler, gegl
+gegl                                    gimp
 gexiv2                                  mirage, gegl, gimp
-ggi
-ghostpcl                                imagemagick
-ghostscript                             cairo, gimp, imagemagick
 giflib                                  libwebp, imlib2, openjdk
 gimp                                    imagemagick
-git                                     libidn2, cmake, python3-setuptools-scm, python3-hatch-vcs, llvm, rustc, harfbuzz, python3-meson, vulkan-loader, xwayland, openjpeg, libfyaml, fast-float, vte3, openjdk, flameshot, poppler
-gjs                                     glib, libsecret, gimp
-glade                                   gtksourceview4
+git                                     libidn2, cmake, python3-setuptools-scm, python3-hatch-vcs, llvm, harfbuzz, python3-meson, shared-mime-info, vulkan-loader, openjpeg, libfyaml, fast-float, vte3, openjdk, poppler
 glew                                    harfbuzz, slop
-glfw                                    harfbuzz, python3-glad
-glib                                    sshfs, w3m, vifm, harfbuzz, dbus-glib, python3-dbus, polkit, gsettings-desktop-schemas, at-spi2-core, shared-mime-info, cairo, pango, vala, gdk-pixbuf, librsvg, gtk+3, graphene, python3-pygobject3, gstreamer, libgudev, pulseaudio, glib-networking, libsoup2, libsoup3, gst-plugins-base, gtk4, qt5-components, qt6, upower, libxklavier, desktop-file-utils, libsecret, gcr3, gcr4, glibmm26, glibmm28, json-glib, libxmlb, vte3, libslirp, spice, qemu, osinfo-db-tools, gtk-vnc, libvirt-glib, gtksourceview4, poppler, babl, gegl, libmypaint, libportal, wireplumber, libfm-extra
+glib                                    sshfs, w3m, vifm, harfbuzz, dbus-glib, python3-dbus, polkit, gsettings-desktop-schemas, at-spi2-core, shared-mime-info, cairo, pango, vala, gdk-pixbuf, librsvg, gtk+3, graphene, python3-pygobject3, gstreamer, libgudev, pulseaudio, glib-networking, libsoup2, libsoup3, gst-plugins-base, gtk4, qt5-components, qt6, upower, libxklavier, desktop-file-utils, libsecret, gcr3, gcr4, glibmm26, glibmm28, json-glib, gsimplecal, libxmlb, vte3, libslirp, spice, qemu, osinfo-db-tools, gtk-vnc, libvirt-glib, gtksourceview4, poppler, babl, gegl, libmypaint
 glib-networking                         glib, libsoup2, libsoup3, glibmm26, glibmm28, gimp
 glibmm26                                atkmm22, pangomm24
 glibmm28                                pangomm25
-glm                                     slop, maim
+glm                                     slop
 glslang                                 mesa, glslc, libplacebo
-glslc                                   gst-plugins-bad, gtk4
-glu                                     freeglut, v4l-utils, fltk
-glusterfs                               qemu
-glycin                                  gdk-pixbuf
+glslc                                   gtk4
+glu                                     freeglut, v4l-utils
 gnome-keyring                           libsecret
-gnome-shell                             polkit
 gnupg                                   git, gpgme, gcr3, gcr4, imagemagick
-gnuplot                                 imagemagick
 gnutls                                  wget, curl, openldap, gnupg, glib-networking, libsecret, gcr4, glibmm26, glibmm28, libcups, cups, ffmpeg, vlc, vte3, qemu, gtk-vnc, exim
 google-chrome
-goom                                    vlc
-gpac                                    x264
-gperftools                              libmypaint
 gpgme                                   gpgmepp
 gpgmepp                                 poppler
-gpm                                     aalib, vim
 graphene                                gst-plugins-base, gtk4
-graphite-font                           graphite2
 graphite2                               harfbuzz
-graphviz                                gcc, llvm, json-c, ruby, vala, wayland, libinput, exiv2, openjdk, gegl, gimp, imagemagick, libexif, pipewire
 grc
-gsasl                                   curl
 gsettings-desktop-schemas               at-spi2-core, glib-networking
 gsimplecal
-gsl                                     gstreamer
-gsm                                     gst-plugins-bad, ffmpeg
-gst-plugins-bad                         gtk4, qt6, spice-gtk
-gst-plugins-base                        pulseaudio, gst-plugins-good, gst-plugins-bad, gst-plugins-ugly, qt6, vlc, spice-gtk, pipewire
-gst-plugins-good                        gst-plugins-bad, gtk4, qt6, spice-gtk
-gst-plugins-ugly
-gstreamer                               gst-plugins-base, spice, spice-gtk, pipewire
-gtest                                   protobuf, android-tools
-gtk+2                                   cairo, alsa-tools
-gtk+3                                   pixman, adwaita-icon-theme, gstreamer, pulseaudio, gst-plugins-base, gst-plugins-good, gst-plugins-bad, libinput, qt5-components, qt6, gcr3, alsa-tools, gtkmm3, vim, gsimplecal, mirage, vte3, qemu, spice-gtk, gtk-vnc, gtksourceview4, poppler, gimp, libportal, libqtxdg
-gtk-doc                                 libtasn1, p11-kit, libidn, libidn2, gnutls, libpsl, glib, harfbuzz, dbus-glib, polkit, cairo, gtk+3, libgudev, upower, libxklavier, libxmlb, gexiv2, gtksourceview4, poppler, gegl
+gst-plugins-base                        pulseaudio, gst-plugins-good, qt6, vlc, spice-gtk
+gst-plugins-good                        gtk4, qt6, spice-gtk
+gstreamer                               gst-plugins-base, spice, spice-gtk
+gtk+3                                   pixman, adwaita-icon-theme, gstreamer, pulseaudio, gst-plugins-base, gst-plugins-good, libinput, qt5-components, qt6, gcr3, alsa-tools, gtkmm3, vim, gsimplecal, mirage, vte3, spice-gtk, qemu, gtk-vnc, gtksourceview4, poppler, gimp
 gtk-vnc                                 virt-manager
-gtk4                                    python3-pygobject3, adwaita-icon-theme, gcr4, alsa-tools, gtkmm4, libadwaita, zenity, vte3, libportal
+gtk4                                    python3-pygobject3, adwaita-icon-theme, gcr4, alsa-tools, gtkmm4, libadwaita, zenity, vte3
 gtkmm3
 gtkmm4                                  pavucontrol
 gtksourceview4                          virt-manager
 guile
-gutenprint                              cups
-gvfs                                    pcmanfm-qt
-harfbuzz                                graphite2, freetype, qt5-components, qt6, libass, openjdk, gimp
+harfbuzz                                graphite2, freetype, qt5-components, qt6, libass, openjdk, poppler, gimp
 hddtemp                                 bumblebee-status
-heimdal-gssapi                          exim
 help2man                                pango, vala, zenity
-hicolor-icon-theme                      gtk+3, gtk4, qt5-components, fltk, obconf-qt
+hicolor-icon-theme                      gtk+3, gtk4, qt5-components, fltk
 highlight                               vifm, gtk4
-highway                                 imlib2
-hp2xx                                   imagemagick
-hplip                                   cups
 hstr
 htop
-http-parser                             nodejs
 hwdata                                  pciutils, usbutils
 hwinfo
-hwloc                                   htop
 i3                                      bumblebee-status
-ibus                                    sdl3, qt6
 icu                                     libpsl, libxml2, boost, harfbuzz, qt5-components, qt6, vte3, nodejs
-imagemagick                             gnupg, feh, openbox
+imagemagick                             gnupg, feh
 imake                                   xxkb
-imlib2                                  w3m, feh, maim, conky, openbox, tint2
-impacket                                curl
+imlib2                                  w3m, feh, maim
 inih                                    exiv2
-inkscape                                imagemagick
-install-tl-unx                          libunistring, gnutls, libgcrypt, libassuan, gnupg, llvm, graphite2, fontconfig, libvorbis, opus, fltk, ffmpeg, cpio, imagemagick
-intel-gpu-tools                         libva
-intel-media-driver                      libva
 intel-vaapi-driver                      libva
+intltool                                libmypaint
 inxi
 iptables                                libvirt
-isl                                     gcc
 iso-codes                               gtk+3, gst-plugins-base, gtk4, libxklavier, gimp
 itstool                                 appstream, gtksourceview4
 iw
-jack                                    pulseaudio, sdl3, mpg123, gst-plugins-good, alsa-plugins, mpv, vlc, qemu, pipewire
-jansson                                 nghttp2
 jasper                                  qt6, gegl, imagemagick
-jbig-kit                                libtiff, imagemagick
-jemalloc                                nghttp2, rustc
-jfsutils                                lvm2
-jing                                    vala
 jq                                      libfyaml
 json-c                                  bind-utils, fontconfig, libmypaint
-json-glib                               gst-plugins-bad, pavucontrol, spice-gtk, osinfo-db-tools, gegl, xdg-desktop-portal
-jsoncpp                                 cmake
-kconfig                                 lxqt-config
-kde-frameworks                          pinentry, liblxqt, lxqt-panel, lxqt-powermanagement, lxqt-runner, lxqt-config, xdg-desktop-portal-lxqt, screengrab
+json-glib                               pavucontrol, spice-gtk, osinfo-db-tools, gegl
 kernel-firmware
-kexec                                   elogind
-keyutils                                mit-kerberos-v5, qemu
-kidletime                               lxqt-powermanagement
-krb4                                    cyrus-sasl
-kwayland                                libkscreen
-kwindowsystem                           liblxqt, lxqt-runner, xdg-desktop-portal-lxqt, screengrab
-ladspa                                  gst-plugins-bad
 lame                                    libsndfile, gst-plugins-good, ffmpeg
-layer-shell-qt                          lxqt-panel, pcmanfm-qt
-lc3plus                                 pipewire
-lcms2                                   gst-plugins-bad, libmng, openjpeg, libplacebo, openjdk, poppler, babl, gegl, gimp, imagemagick
-lcov                                    libseccomp
-ldacbt                                  gst-plugins-bad, pipewire
-leancrypto                              gnutls
-lensfun                                 gegl
-lerc                                    libtiff
-liba52                                  gst-plugins-ugly, vlc
-libaacplus                              ffmpeg
+lcms2                                   libmng, openjpeg, libplacebo, openjdk, poppler, babl, gegl, gimp, imagemagick
+liba52                                  vlc
 libadwaita                              zenity
 libaio                                  lvm2, qemu
-libajantv2                              gst-plugins-bad
-libaom                                  gst-plugins-bad, ffmpeg, vlc
+libaom                                  ffmpeg, vlc
 libarchive                              docbook-xml, docbook-dtd3, docbook-dtd4, archivemount, cmake, lnav, fontconfig, vlc, osinfo-db-tools, openjdk
-libass                                  gst-plugins-bad, ffmpeg, mpv, vlc
+libass                                  ffmpeg, mpv, vlc
 libassuan                               pinentry, gnupg, gpgme
-libasyncns                              pulseaudio
-libatomic-ops                           gc, libdrm
-libaudit                                linux-pam, sudo
-libavc1394                              gst-plugins-good
-libavif                                 gdk-pixbuf
-libavtp                                 gst-plugins-bad, alsa-plugins
-libbacktrace                            gimp
-libbluray                               ffmpeg, mpv, vlc
-libbpf                                  v4l-utils, qemu
-libbsd                                  shadow
-libcaca                                 gst-plugins-good, ffmpeg, mpv, vlc
-libcacard                               spice, qemu, spice-gtk
-libcamera                               pipewire
-libcanberra                             pavucontrol, vim, pipewire
 libcap                                  bind-utils, ntp
-libcap-ng                               gnome-keyring, qemu
-libcddb                                 vlc
-libcdio                                 gst-plugins-ugly, ffmpeg
-libcelt                                 ffmpeg
+libcap-ng                               gnome-keyring, spice-gtk, qemu
 libclc                                  mesa
-libcloudproviders                       gtk+3, gtk4
 libcups                                 gtk+3, gtk4, qt5-components, qt6, google-chrome, zen-browser, brave-origin, openjdk, imagemagick
-libdbusmenu-lxqt                        lxqt-qtplugin, lxqt-panel
-libdc1394                               ffmpeg, vlc
-libdc1394_2                             gst-plugins-bad
-libdca                                  gst-plugins-bad, ffmpeg, vlc
-libde265                                gst-plugins-bad
-libdisplay-info                         mesa
-libdrm                                  cairo, libva, mesa, ffmpeg, pipewire
-libdv                                   gst-plugins-good, vlc
-libdvbpsi                               vlc
-libdvdcss                               mpv, vlc
-libdvdnav                               gst-plugins-bad, mpv, vlc
-libdvdread                              gst-plugins-bad, gst-plugins-ugly, mpv, vlc
-libdw                                   gstreamer, qemu
-libeconf                                linux-pam
-libedit                                 openssh, mit-kerberos-v5, ntp
-libei                                   xwayland
-libepoxy                                gtk+3, gtk4, xwayland, xorg-server
+libdrm                                  cairo, libva, mesa, ffmpeg
+libepoxy                                gtk+3, gtk4, xorg-server
 liberation-fonts-ttf
 libev                                   nghttp2, i3
-libevdev                                libinput, libei, xorg-evdev-driver
+libevdev                                libinput, xorg-evdev-driver
 libevent                                tmux, nghttp2, ntp
-libexif                                 gst-plugins-bad, feh, libfm-qt
-libfm-extra                             menu-cache
-libfm-qt                                lxqt-qtplugin, pcmanfm-qt, xdg-desktop-portal-lxqt, lximage-qt
-libfpx                                  imagemagick
 libfyaml                                appstream
-libgccjit                               rustc
-libgcrypt                               libssh2, libxslt, gnupg, gst-plugins-bad, libsecret, gcr3, gcr4, xwayland, xorg-server, vlc, qemu, gtk-vnc
-libgit2                                 rustc
-libglvnd                                mesa
+libgcrypt                               libssh2, libxslt, gnupg, libsecret, gcr3, gcr4, xorg-server, vlc, qemu, gtk-vnc
 libgpg-error                            libgcrypt, libassuan, libksba, pinentry
 libgudev                                gst-plugins-base, upower, gimp
-libgxps                                 imagemagick
-libheif                                 imlib2, gimp, imagemagick
-libid3tag                               imlib2
 libidn                                  gnutls, libpsl, whois, vlc, exim
 libidn2                                 gnutls, libpsl, wget, curl, whois
-libiec61883                             gst-plugins-good, ffmpeg
-libiff                                  gimp
-libilbc                                 ffmpeg
-libilbm                                 gimp
-libimobiledevice                        upower, solid
 libinput                                qt5-components, qt6, xorg-libinput-driver
-libiscsi                                qemu
-libjpeg-turbo                           gdk-pixbuf, libtiff, lcms2, v4l-utils, gst-plugins-base, qt5-components, libwebp, libmng, jasper, qt6, fltk, imlib2, feh, mpv, spice, qemu, spice-gtk, openjdk, maim, poppler, gegl, imagemagick
-libjxl                                  gdk-pixbuf, imlib2, ffmpeg, gimp, imagemagick
-libkate                                 gst-plugins-bad, vlc
+libjpeg-turbo                           libtiff, gdk-pixbuf, lcms2, v4l-utils, gst-plugins-base, qt5-components, libwebp, libmng, jasper, qt6, fltk, imlib2, feh, mpv, spice, spice-gtk, qemu, openjdk, maim, poppler, imagemagick
 libksba                                 gnupg
-libkscreen                              lxqt-config
-liblsmash                               x264
-liblxqt                                 lxqt-globalkeys, lxqt-qtplugin, lxqt-panel, pcmanfm-qt, lxqt-powermanagement, lxqt-admin, lxqt-about, lxqt-config, lxqt-policykit, lxqt-sudo, lxqt-openssh-askpass, lxqt-session, lxqt-notificationd, pavucontrol-qt, qps
 libmad                                  vlc
-libmatroska                             vlc
-libmetalink                             curl
-libmfx                                  gst-plugins-bad, vlc
-libmicrodns                             vlc
-libmms                                  gst-plugins-bad
 libmng                                  qt6, gimp
-libmnl                                  libnftnl, iptables
-libmodplug                              gst-plugins-bad, ffmpeg, vlc
-libmpdec                                python3
-libmpeg2                                gst-plugins-ugly, vlc
-libmtp                                  vlc
+libmnl                                  libnftnl
+libmpeg2                                vlc
 libmypaint                              mypaint-brushes, gimp
-libmysofa                               pipewire
-libnetfilter-conntrack                  iptables
-libnfnetlink                            iptables
-libnfs                                  vlc, qemu
 libnftnl                                iptables
-libnice                                 gst-plugins-bad
 libnl                                   htop, iw, wpa-supplicant
-libnotify                               vlc
-libnsgif                                gegl
 libnsl                                  linux-pam, opensp, gstreamer, python3, exim
-libnut                                  ffmpeg
-libofa                                  gst-plugins-bad
 libogg                                  libvorbis, flac, gst-plugins-base, vlc
-libopenmpt                              gst-plugins-bad
-libopenni                               gst-plugins-bad
 libosinfo                               virt-manager
-libpaper                                cups
-libpcap                                 iptables
 libplacebo                              ffmpeg, mpv, vlc
-libpmem                                 qemu
-libpng                                  gcc, freetype, pixman, cairo, gdk-pixbuf, slang, gst-plugins-base, libwebp, qt6, fltk, imlib2, xorg-applications, openjpeg, feh, vlc, qemu, openjdk, maim, poppler, imagemagick
-libportal                               xdg-desktop-portal
-libproxy                                wget, glib-networking, qt6, vlc
+libpng                                  freetype, pixman, cairo, gdk-pixbuf, slang, gst-plugins-base, libwebp, qt6, fltk, imlib2, xorg-applications, openjpeg, feh, vlc, qemu, openjdk, maim, poppler, imagemagick
 libpsl                                  wget, curl, libsoup2, libsoup3
 libptytty                               rxvt-unicode
 libpwquality
-libqrencode                             gst-plugins-bad
-libqtxdg                                liblxqt, qtxdg-tools, screengrab
-libraqm                                 imagemagick
 libraw                                  gegl, imagemagick
-libraw1394                              gst-plugins-good, vlc
-libressl                                openssh
-librsvg                                 freetype, cairo, gdk-pixbuf, adwaita-icon-theme, gst-plugins-bad, gtk4, imlib2, vlc, flameshot, babl, gegl, gimp, imagemagick, openbox
-librtmp                                 curl, ffmpeg
+librsvg                                 freetype, cairo, gdk-pixbuf, adwaita-icon-theme, gtk4, imlib2, vlc, babl, gegl, gimp, imagemagick
 libsamplerate                           pulseaudio, alsa-plugins, alsa-utils, vlc
-libseccomp                              gnutls, bubblewrap, qemu
+libseccomp                              gnutls, qemu
 libsecret                               pinentry, gcr3, gcr4
-libsectok                               openssh
-libshout                                gst-plugins-good, vlc
-libsidplay                              gst-plugins-ugly
 libsigc++2                              glibmm26, cairomm114
 libsigc++3                              glibmm28, cairomm118, pavucontrol
 libslirp                                qemu
-libsndfile                              lame, libsamplerate, sbc, pulseaudio, gst-plugins-bad, pipewire
-libsodium                               vim
-libsoup2                                gst-plugins-good, gst-plugins-bad, osinfo-db-tools
+libsndfile                              lame, libsamplerate, pulseaudio
+libsoup2                                gst-plugins-good, osinfo-db-tools
 libsoup3                                gst-plugins-good
-libspectre                              cairo, imlib2
-libspf2                                 exim
-libspiro                                gegl
-libsrtp                                 gst-plugins-bad
-libssh                                  exiv2, ffmpeg, qemu
-libssh2                                 curl, rustc, cargo-c, gst-plugins-bad, vlc, qemu
-libstatgrab                             lxqt-panel
-libstemmer                              libxmlb, appstream
-libsysstat                              lxqt-panel
-libtar                                  vlc
+libssh2                                 curl, rustc, cargo-c, vlc, qemu
 libtasn1                                p11-kit, gnutls, qemu
-libthai                                 pango
-libtheora                               gst-plugins-base, ffmpeg, vlc
 libtiff                                 gdk-pixbuf, lcms2, libwebp, qt6, imlib2, openjpeg, poppler, gegl, gimp, imagemagick
-libtirpc                                linux-pam, xwayland, xorg-server, libnsl, lsof
-libtizonia                              mesa
-libu2f-emu                              qemu
-libumfpack                              gegl
-libunibreak                             libass
-libunistring                            libidn2, gnutls, libpsl, guile
+libtirpc                                linux-pam, xorg-server, libnsl, lsof
+libunistring                            libidn2, gnutls, libpsl, lnav, guile
 libunwind                               llvm, mesa, gstreamer, libinput, xorg-server, libplacebo, gimp
-libupnp                                 vlc
 liburcu                                 bind-utils
-libusb                                  gnupg, sdl3, gst-plugins-bad, upower, cups, usbredir, qemu, usbutils, pipewire
+libusb                                  gnupg, sdl3, upower, cups, usbredir, qemu, usbutils
 libuv                                   cmake, bind-utils, nodejs
-libva                                   mesa, libva-utils, gst-plugins-bad, intel-vaapi-driver, ffmpeg, mpv, vlc
+libva                                   mesa, libva-utils, intel-vaapi-driver, ffmpeg, mpv, vlc
 libva-utils
 libvirt                                 libvirt-glib, python3-libvirt
 libvirt-glib                            virt-manager
-libvisual                               gst-plugins-base
-libvncclient                            vlc
 libvorbis                               libsndfile, gst-plugins-base, ffmpeg, vlc
 libvpx                                  gst-plugins-good, ffmpeg, vlc
-libvsxu                                 vlc
-libwacom                                libinput
-libwebp                                 libtiff, gst-plugins-bad, qt6, imlib2, ffmpeg, maim, gegl, gimp, imagemagick
-libwmf                                  gimp, imagemagick
+libwebp                                 libtiff, qt6, imlib2, ffmpeg, maim, gegl, gimp, imagemagick
 libx86emu                               hwinfo
 libxau                                  libxcb
-libxcb                                  xorg-libraries, libxkbcommon, xcb-util, pipewire
+libxcb                                  xorg-libraries, libxkbcommon, xcb-util
 libxcrypt-compat                        openoffice
-libxcvt                                 xwayland, xorg-server
+libxcvt                                 xorg-server
 libxdmcp                                libxcb
-libxkbcommon                            xkeyboard-config, gtk+3, sdl3, gst-plugins-bad, gtk4, qt5-components, qt6, libei, i3, flameshot, lxqt-panel
+libxkbcommon                            xkeyboard-config, gtk+3, sdl3, gtk4, qt5-components, qt6, i3
 libxklavier
-libxml2                                 wpa-supplicant, libxslt, libarchive, docbook-xml, docbook-xsl, nghttp2, llvm, bind-utils, xcb-proto, fontconfig, shared-mime-info, cairo, wayland, spirv-llvm-translator, libsoup2, libsoup3, gst-plugins-bad, libxklavier, libei, appstream, vlc, vte3, libvirt, osinfo-db-tools, libvirt-glib, gtksourceview4, gimp, conky
+libxml2                                 wpa-supplicant, libxslt, libarchive, docbook-xml, docbook-xsl, gcc, nghttp2, llvm, bind-utils, xcb-proto, fontconfig, shared-mime-info, cairo, spirv-llvm-translator, libsoup2, libsoup3, libxklavier, appstream, vlc, vte3, libvirt, osinfo-db-tools, libvirt-glib, gtksourceview4, gimp
 libxmlb                                 appstream
-libxslt                                 linux-pam, p11-kit, libxml2, python3-lxml, glib, docbook-xsl, xmlto, libsigc++2, libsigc++3, xorgproto, libxdmcp, libxcb, elogind, polkit, vala, libdrm, bubblewrap, wayland, gtk+3, xdg-user-dirs, upower, libsecret, gcr3, gcr4, gnome-keyring, glibmm26, glibmm28, appstream, exiv2, osinfo-db-tools
+libxslt                                 linux-pam, p11-kit, libxml2, python3-lxml, glib, docbook-xsl, xmlto, libsigc++2, libsigc++3, xorgproto, libxdmcp, libxcb, elogind, polkit, vala, libdrm, gtk+3, xdg-user-dirs, upower, libsecret, gcr3, gcr4, gnome-keyring, glibmm26, glibmm28, appstream, exiv2, osinfo-db-tools
 libyajl                                 i3, libvirt, libvirt-glib
 libyaml                                 python3-pyyaml, ruby, libfyaml, dtc
-lilv                                    gst-plugins-bad, pipewire
-links                                   xmlto, docbook-utils, xorg-libraries, xdg-utils
 linux-pam                               shadow, libpwquality, openssh, cyrus-sasl, sudo, elogind, polkit, gnome-keyring, xorg-applications, cups, fcron, qemu, exim, at
-liquid-rescale                          imagemagick
-lirc                                    pulseaudio, vlc
-live555                                 vlc
-llvm                                    dhcpcd, rustc, spirv-llvm-translator, rust-bindgen, mesa, v4l-utils, qt6, flameshot, imagemagick
-lm-sensors                              htop, mesa, lxqt-panel
+llvm                                    dhcpcd, rustc, spirv-llvm-translator, rust-bindgen, libclc, mesa, v4l-utils, qt6, libfyaml, imagemagick
+lm-sensors                              htop, mesa
 lmdb                                    cyrus-sasl
 lnav
-log4cplus                               libstatgrab
-lrdf                                    gst-plugins-bad
 lrzip
 lsb-tools
 lshw
 lsof
 lsscsi
-ltc-tools                               gst-plugins-bad
-lua                                     highlight, libinput, vim, vlc, gimp, conky, wireplumber
+lua                                     highlight, libinput, vim, vlc, gimp
 luajit                                  mpv, gegl
 luit                                    xterm
 lvm2
-lximage-qt
-lxqt-about
-lxqt-admin
-lxqt-build-tools                        libqtxdg, lxqt-menu-data, libsysstat, lxqt-themes, obconf-qt, screengrab
-lxqt-config
-lxqt-globalkeys                         lxqt-panel, lxqt-runner
-lxqt-menu-data                          lxqt-panel, pcmanfm-qt
-lxqt-notificationd
-lxqt-openssh-askpass
-lxqt-panel
-lxqt-policykit                          polkit
-lxqt-powermanagement
-lxqt-qtplugin
-lxqt-runner
-lxqt-session
-lxqt-sudo
-lxqt-themes
-lynx                                    linux-pam, xmlto, docbook-utils, xorg-libraries, xdg-utils, pavucontrol
-lzfse                                   qemu
 lzip
 lzo                                     libarchive, cairo, qemu
 maim
 make-ca                                 p11-kit, gnutls, wget, curl, python3-requests, mesa, glib-networking, qt6, perl-io-socket-ssl, vte3, openjdk
-man2html                                xterm
-mandoc                                  feh
-mariadb                                 cyrus-sasl, openldap, qt5-components, qt6, exim
-matplotlib                              python3-pyparsing
-maxflow                                 gegl
-md4c                                    flameshot
-mdadm                                   lvm2
-media-player-info                       solid
-menu-cache                              libfm-qt, lxqt-panel
-mercurial                               python3-setuptools-scm, cmake, openjdk
-mesa                                    harfbuzz, libva, vulkan-loader, glu, freeglut, libepoxy, sdl3, gst-plugins-base, qt5-components, qt6, glew, xorg-applications, xwayland, mpv, qemu, kwayland
-mesa-demos                              mesa
-microdns                                gst-plugins-bad
-minisql                                 unixodbc
+mesa                                    harfbuzz, libva, vulkan-loader, glu, freeglut, libepoxy, sdl3, gst-plugins-base, qt5-components, qt6, glew, fltk, xorg-applications, mpv, qemu
 mirage
 mit-kerberos-v5                         openssh, curl, cyrus-sasl, sudo, libsoup2, libsoup3, qt5-components, qt6, libtirpc
-mjpeg-tools                             gst-plugins-bad
-mm-common                               libsigc++2, libsigc++3, glibmm26, glibmm28
-mono                                    libidn
 mpg123                                  libsndfile, gst-plugins-good
-mplex2                                  gst-plugins-bad
 mpv
-mrg                                     gegl
-mruby                                   nghttp2
 mtdev                                   libinput, qt5-components, qt6, xorg-evdev-driver
-munit                                   libei
-muparser                                lxqt-runner
-musepack                                gst-plugins-bad, vlc
-musepack-tools
 mypaint-brushes                         gimp
-mysql                                   cyrus-sasl, openldap, qt5-components, qt6, exim
 nasm                                    libjpeg-turbo, dav1d, libvpx, lame, x264, x265, libaom, gst-plugins-good, libass, xvid, ffmpeg
-ncompress                               xorg-libraries
-neon                                    gst-plugins-bad
 net-tools                               gnutls, openssh
-netmap                                  qemu
-nettle                                  gnutls, libarchive, gst-plugins-bad, xwayland, xorg-server, qemu
-nftables                                iptables
-nghttp2                                 curl, cmake, bind-utils, libsoup2, libsoup3, nodejs
-ngtcp2                                  curl
-nickle                                  xorg-applications
-nmap                                    lsof
-nodejs                                  flameshot
+nettle                                  gnutls, libarchive, xorg-server, qemu
+nghttp2                                 curl, cmake, bind-utils, libsoup3, nodejs
+nodejs
 noto-color-emoji-ttf
-noto-fonts-ttf
-npm                                     nodejs
+noto-fonts-ttf                          feh
 npth                                    gnupg
 nspr                                    nss
 nss                                     p11-kit, make-ca, google-chrome, zen-browser, brave-origin, poppler
 ntp                                     dhcpcd
-nuklear                                 libplacebo
-numactl                                 x265, qemu
 numlockx
-obconf-qt
-ocaml                                   llvm
 oniguruma                               slang, jq
-onnxruntime                             gst-plugins-bad
-open-mpi                                boost
-openal                                  mpg123, gst-plugins-bad, qt6, ffmpeg, mpv
-openbox                                 obconf-qt
-opencl                                  gegl
-opencore-amr                            ffmpeg
-opencv                                  gst-plugins-bad
 opendesktop-fonts-ttf
-opendmarc                               exim
-openexr                                 gst-plugins-bad, gegl, gimp, imagemagick
-openh264                                gst-plugins-bad
 openjade                                docbook-dsssl, docbook-utils
 openjdk                                 libidn, cmake
-openjpeg                                gst-plugins-bad, ffmpeg, poppler, gimp, imagemagick
+openjpeg                                ffmpeg, poppler, gimp, imagemagick
 openldap                                curl, cyrus-sasl, gnupg, sudo, mit-kerberos-v5, exim
-openmax                                 vlc
 openoffice
-opensc                                  openssh
-openslp                                 openldap
 opensp                                  openjade, docbook-dsssl
-openssh                                 libssh2, curl, sshfs, git, gcr4, gnome-keyring, flameshot
-opie                                    sudo
-opus                                    libsndfile, gst-plugins-base, gst-plugins-bad, ffmpeg, vlc, spice, pipewire
-orc                                     pulseaudio, gst-plugins-base, gst-plugins-good, gst-plugins-bad, gst-plugins-ugly, spice
+openssh                                 libssh2, curl, sshfs, git, gcr4, gnome-keyring
+opus                                    libsndfile, gst-plugins-base, ffmpeg, vlc, spice
+orc                                     pulseaudio, gst-plugins-base, gst-plugins-good, spice
 osinfo-db                               libosinfo
 osinfo-db-tools                         osinfo-db
-oxygen-icons                            pcmanfm-qt
-p11-kit                                 make-ca, gnutls, python3-requests, gcr3, gcr4, nss, flameshot
+oxygen-icons
+p11-kit                                 make-ca, gnutls, python3-requests, gcr3, gcr4, nss
 pamixer
-pandoc                                  openjdk
-pango                                   librsvg, gtk+3, gst-plugins-base, gst-plugins-bad, gtk4, pangomm24, pangomm25, i3, gegl, imagemagick, openbox
+pango                                   librsvg, gtk+3, gst-plugins-base, gtk4, pangomm24, pangomm25, i3, gegl, imagemagick
 pangomm24                               gtkmm3
 pangomm25                               gtkmm4
-papi                                    gtk+3
-parted                                  lvm2
-passivetex                              xmlto
 password-store                          dmenu
 patchelf                                python3-meson, python3-dbus
 pavucontrol                             bumblebee-status
-pavucontrol-qt
 pciutils                                qt6
-pcmanfm-qt
 pcre                                    ag, i3
-pcsc-lite
 perl-anyevent                           perl-anyevent-i3
 perl-anyevent-i3                        i3
-perl-authen-sasl                        git
 perl-business-isbn                      perl-uri
 perl-business-isbn-data                 perl-business-isbn
 perl-canary-stability                   perl-anyevent
+perl-class-inspector                    perl-file-sharedir
 perl-common-sense                       perl-types-serialiser
 perl-file-fcntllock                     exim
-perl-http-daemon                        wget
+perl-file-sharedir                      perl-xml-parser
+perl-file-sharedir-install              perl-file-sharedir
 perl-io-socket-ssl                      wget, git, ntp
 perl-json-xs                            perl-anyevent-i3
 perl-mime-base32                        perl-uri
 perl-net-ssleay                         perl-io-socket-ssl
-perl-pod-pom-view-restructured          cyrus-sasl
-perl-pod-simple                         i3
 perl-sgmlspm                            docbook-utils, fontconfig
-perl-test-command                       feh
-perl-test-fatal                         perl-uri
-perl-test-needs                         perl-uri
-perl-test-warnings                      perl-uri
 perl-types-serialiser                   perl-json-xs
 perl-uri                                perl-io-socket-ssl
-pgp                                     imagemagick
-phodav                                  spice-gtk
-php                                     libsoup2, libsoup3, cups
-picogui
-pigz                                    openjdk
+perl-xml-parser                         pulseaudio, intltool
 pinentry                                gnupg
-pipewire                                sdl3, mpv, qemu, wireplumber, xdg-desktop-portal
-pixman                                  cairo, xwayland, xorg-server, spice, qemu
-plasma                                  polkit, lxqt-panel, pcmanfm-qt, lxqt-config
-plasma-wayland-protocols                kwindowsystem, kidletime, kwayland, libkscreen
-pngcrush                                gimp
-pngnq                                   gimp
-polkit                                  elogind, spice-gtk, polkit-qt, lxqt-admin
-polkit-gnome                            polkit
-polkit-qt                               liblxqt, lxqt-policykit
-poly2tri-c                              gegl
+pixman                                  cairo, xorg-server, spice, qemu
+polkit                                  elogind, upower, spice-gtk
 poppler                                 cairo, gegl, gimp
 popt                                    rsync
-portaudio                               mpg123
-postfix                                 gnupg, sudo, fcron, at
-postgresql                              cyrus-sasl, openldap, qt5-components, qt6, exim
-potrace                                 imagemagick
-pov-ray                                 imagemagick
-profiles                                imagemagick
-projectm                                vlc
 protobuf                                qt6, vlc, android-tools
-pulseaudio                              sdl3, mpg123, gst-plugins-good, qt6, alsa-plugins, pamixer, pavucontrol, ffmpeg, mpv, vlc, qemu, spice-gtk, gtk-vnc, pipewire, lxqt-panel, pavucontrol-qt
+pulseaudio                              sdl3, mpg123, gst-plugins-good, qt6, alsa-plugins, pamixer, pavucontrol, ffmpeg, mpv, vlc, spice-gtk, qemu, gtk-vnc
 pwgen
-python2                                 yasm, alsa-lib, cups
 python3
-python3-asciidoc                        git, nasm, xorgproto, graphite2, xorg-libraries, i3, gegl
 python3-attrs
-python3-build                           python3-setuptools-scm, python3-meson, python3-hatch-fancy-pypi-readme, virt-manager
+python3-build                           python3-setuptools-scm, python3-poetry-core, python3-meson, python3-hatch-fancy-pypi-readme, virt-manager
 python3-charset-normalizer              python3-requests
-python3-cloudpickle                     python3-attrs
-python3-colorama                        python3-psutil
 python3-cython                          libseccomp, yasm, python3-pyyaml, python3-meson
-python3-dateutil                        python3-urllib3
 python3-dbus                            dbus, libsecret
-python3-dbusmock                        polkit, upower, libportal, xdg-desktop-portal
-python3-docutils                        glib, sshfs, pango, gdk-pixbuf, librsvg, libdrm, gtk4, alsa-utils, json-glib, mpv, xdg-desktop-portal
-python3-docwriter                       freetype
-python3-ducktype                        dbus
-python3-editables                       python3-hatchling
-python3-exceptiongroup                  python3-pyproject-metadata
-python3-filelock                        python3-build
-python3-flake8                          python3-setuptools-scm
-python3-fonttools                       graphite2, harfbuzz
-python3-furo                            xdg-desktop-portal
-python3-gi-docgen                       glib, at-spi2-core, pango, gdk-pixbuf, librsvg, libsoup2, libsoup3, gtk4, libsecret, gcr3, gcr4, json-glib, appstream, libadwaita, vte3, gtk-vnc, gimp, libportal
+python3-docutils                        glib, sshfs, pango, gdk-pixbuf, librsvg, libdrm, gtk4, alsa-utils, json-glib, mpv
 python3-glad                            libplacebo
-python3-griffe                          python3-setuptools-scm
 python3-hatch-fancy-pypi-readme         python3-attrs
 python3-hatch-vcs                       python3-urllib3, python3-attrs
 python3-hatchling                       python3-pygments, python3-hatch-vcs, python3-hatch-fancy-pypi-readme
-python3-hotdoc                          gstreamer, gst-plugins-base, gst-plugins-good, gst-plugins-bad, gst-plugins-ugly
-python3-httpx                           python3-urllib3
-python3-hypercorn                       python3-urllib3
-python3-hypothesis                      python3-attrs
 python3-idna                            python3-requests
 python3-importlib-metadata              python3-build
 python3-installer                       python3-build
 python3-ipaddr                          virt-manager
-python3-kdcproxy                        mit-kerberos-v5
+python3-lazy-importer                   python3-importlib-metadata
 python3-libvirt                         virt-manager
-python3-lxml                            itstool, elogind, virt-manager, wireplumber
+python3-lxml                            itstool, elogind, virt-manager
 python3-mako                            glib, mesa
-python3-markdown                        glib
-python3-meson                           python3-dbus
-python3-mock                            python3-urllib3
+python3-meson                           python3-dbus, dtc
 python3-mutagen
-python3-mypy                            python3-setuptools-scm, python3-attrs
-python3-myst-parser                     llvm
-python3-numpy                           boost
 python3-pathspec                        python3-hatchling
-python3-pep8                            python3-pygobject3
 python3-pluggy                          python3-hatchling
+python3-poetry-core                     python3-tomlkit
 python3-psutil                          llvm, bumblebee-status
-python3-pyatspi2                        gtk+3
 python3-pycairo                         python3-pygobject3, mirage
 python3-pycurl                          python3-urlgrabber
-python3-pydbus                          gtk4
-python3-pyflakes                        python3-pygobject3
 python3-pygments                        llvm, gegl
 python3-pygobject3                      dbus, python3-dbus, gtk4, upower, libsecret, mirage, libvirt-glib, virt-manager, gegl, gimp
-python3-pyleak                          python3-psutil
-python3-pympler                         python3-attrs
 python3-pyparsing                       libinput, spice
-python3-pyperf                          python3-psutil
-python3-pypinfo                         python3-psutil
 python3-pyproject-hooks                 python3-build
 python3-pyproject-metadata              python3-meson
-python3-pyrad                           mit-kerberos-v5
-python3-pysocks                         python3-urllib3, python3-requests
-python3-pytest                          python3-cython, python3-mako, python3-trove-classifiers, python3-setuptools-scm, python3-pluggy, python3-pathspec, python3-editables, python3-pygments, python3-hatch-vcs, python3-urllib3, python3-idna, python3-charset-normalizer, python3-requests, python3-pyyaml, python3-pyproject-metadata, python3-meson, xkeyboard-config, python3-pycairo, python3-pygobject3, brotli, libinput, python3-hatch-fancy-pypi-readme, python3-attrs, python3-psutil, python3-glad, python3-six, python3-pyparsing, osinfo-db-tools, python3-pyproject-hooks, python3-build, libportal, xdg-desktop-portal, python3-pyxdg
-python3-pytest-cov                      python3-charset-normalizer, python3-requests, python3-build
-python3-pytest-httpbin                  python3-requests
-python3-pytest-instafail                python3-psutil
-python3-pytest-mock                     python3-requests, python3-meson, python3-build
-python3-pytest-mypy-plugins             python3-attrs
-python3-pytest-rerunfailures            python3-build
-python3-pytest-subtests                 python3-psutil
-python3-pytest-timeout                  python3-setuptools-scm, python3-urllib3
-python3-pytest-xdist                    python3-requests, python3-attrs, python3-psutil, python3-build
-python3-pyxdg                           openbox
 python3-pyyaml                          llvm, mesa
-python3-quart                           python3-urllib3
-python3-quart-trio                      python3-urllib3
-python3-railroad-diagrams               python3-pyparsing
-python3-recommonmark                    libinput
 python3-requests                        osinfo-db-tools, virt-manager
-python3-rich                            python3-setuptools-scm
-python3-ruff                            python3-setuptools-scm
 python3-setuptools-scm                  python3-pluggy, python3-hatch-vcs, python3-zipp, python3-importlib-metadata
 python3-six                             spice, python3-urlgrabber
-python3-sphinx                          cyrus-sasl, libuv, nghttp2, cmake, llvm, bind-utils, at-spi2-core, libtiff, extra-cmake-modules, libfyaml, wireplumber, xdg-desktop-portal
-python3-sphinx-copybutton               xdg-desktop-portal
-python3-sphinx-rtd-theme                libinput, libfyaml, qemu, wireplumber
-python3-sphinxext-opengraph             xdg-desktop-portal
-python3-structlog                       libei
-python3-testpath                        python3-pyproject-hooks
-python3-tornado                         python3-urllib3
-python3-trio                            python3-urllib3
+python3-tomlkit                         python3-hatchling
 python3-trove-classifiers               python3-hatchling
-python3-trustme                         python3-urllib3, python3-requests
 python3-urlgrabber                      virt-manager
 python3-urllib3                         python3-requests
-python3-uv                              python3-build
-python3-wcag-contrast-ratio             python3-pygments
-python3-xdist                           xkeyboard-config
-python3-xmlschema
+python3-vcs-versioning                  python3-setuptools-scm
 python3-zipp                            python3-importlib-metadata
-python3-zope-interface                  python3-attrs
 pytrash
 qemu                                    libvirt
-qjson                                   libdbusmenu-lxqt
-qoi                                     gimp
-qps
 qt5-components                          pinentry, google-chrome, zen-browser, brave-origin
-qt6                                     pinentry, highlight, cmake, v4l-utils, gst-plugins-good, extra-cmake-modules, oxygen-icons, appstream, google-chrome, zen-browser, brave-origin, vlc, flameshot, poppler, libportal, polkit-qt, kwindowsystem, kconfig, solid, kidletime, kwayland, libkscreen, layer-shell-qt, lxqt-build-tools, libqtxdg, libfm-qt, obconf-qt, qtermwidget
-qterminal
-qtermwidget                             qterminal
-qtxdg-tools                             lxqt-session
-quiche                                  curl
-radiance                                imagemagick
-ragel                                   harfbuzz
-ralcgm                                  imagemagick
+qt6                                     pinentry, highlight, cmake, v4l-utils, gst-plugins-good, extra-cmake-modules, oxygen-icons, appstream, google-chrome, zen-browser, brave-origin, vlc, poppler
 rclone                                  vifm
-rdma-core                               qemu
-reiserfsprogs                           lvm2
-rendercheck                             xwayland, xorg-server
-resolv-wrapper                          mit-kerberos-v5
-reusetool                               extra-cmake-modules
-rhash                                   cmake
-rpcsvc-proto                            linux-pam
 rpm                                     openoffice
-rrdtool                                 lm-sensors
 rsync                                   llvm, vim
-rtmpdump                                gst-plugins-bad
-rubberband                              ffmpeg
 ruby                                    docbook-xsl, vim, gegl
 rust-bindgen                            mesa
 rustc                                   git, cargo-c, lnav, ruby, cbindgen, rust-bindgen, gstreamer, python3-glad
 rxvt-unicode
-samba                                   curl, libsoup2, libsoup3, ffmpeg, vlc
-sane                                    imagemagick
 sassc                                   gtk+3, gtk4, libadwaita
-saxon6                                  docbook-xsl
-sbc                                     pulseaudio, gst-plugins-bad, pipewire
-schroedinger                            ffmpeg, vlc
-screengrab
-sdl-image                               v4l-utils
-sdl12-compat                            libmpeg2, vlc
-sdl2-compat                             mpg123, v4l-utils, gst-plugins-base, libwebp, qt6, ffmpeg, mpv, qemu, gegl, pipewire
+sdl2-compat                             mpg123, v4l-utils, gst-plugins-base, libwebp, qt6, ffmpeg, mpv, qemu, gegl
 sdl3                                    sdl2-compat
-selinux                                 elogind, bubblewrap, qemu
-sendmail                                gnupg, sudo, fcron, at
 sgml-common                             opensp, docbook-dtd3, docbook-dtd4, docbook-dsssl
 shadow
-shared-mime-info                        glib, gdk-pixbuf, python3-pyxdg
+shared-mime-info                        glib, gdk-pixbuf
 shellcheck
-shine                                   vlc
-sidplay-libs                            vlc
-silgraphite                             graphite2
 simdutf                                 vte3, nodejs
 slang                                   aalib
 slop                                    maim
-snappy                                  qemu
-sndio                                   sdl3
-solid                                   lxqt-panel, lxqt-powermanagement
-soundtouch                              gst-plugins-bad
-soxr                                    pulseaudio, vlc
-spandsp                                 gst-plugins-bad
-spatialaudio                            vlc
-spdylay                                 nghttp2
-speech-dispatcher                       qt6
-speex                                   libsndfile, pulseaudio, gst-plugins-good, alsa-plugins, ffmpeg, vlc
-spice                                   qemu, spice-gtk
+spice                                   spice-gtk, qemu
 spice-gtk                               virt-manager
 spice-protocol                          spice
 spirv-headers                           spirv-tools
-spirv-llvm-translator                   libclc
+spirv-llvm-translator                   libclc, mesa
 spirv-tools                             spirv-llvm-translator, glslang, glslc
-spnego                                  curl
-srt                                     gst-plugins-bad, ffmpeg, vlc
 sshfs                                   vifm
-sssd                                    sudo
-startup-notification                    rxvt-unicode, i3, openbox
-stunnel                                 curl
-subversion                              git, cmake
+startup-notification                    rxvt-unicode, i3
 sudo                                    python3-setuptools-scm
-svgalib                                 mpv
-svt-av1                                 gst-plugins-bad, ffmpeg
-svthevcenc                              gst-plugins-bad
 swig                                    dtc
-sysprof                                 glib, pango, libsoup2, libsoup3, gtk4
-sysstat                                 openssh
 taglib                                  gst-plugins-good, vlc
-tcb                                     shadow
-tdb                                     pulseaudio, exim
-texlive                                 libunistring, gnutls, libgcrypt, libassuan, gnupg, llvm, graphite2, fontconfig, libvorbis, opus, libunwind, jasper, fltk, ffmpeg, dtc, cpio, imagemagick
-thin-provisioning-tools                 lvm2
 time
-tint2
-tinysparql                              gtk+3, gtk4
 tk                                      git, ruby, python3
 tmux
-tpm2-tss                                libsecret
 traceroute
-transfig
 translate-shell
 tree
-tremor                                  gst-plugins-base, vlc
-trousers                                gnutls
-tslib                                   qt6
 tunctl                                  virt-manager
-twm                                     xinit
-twolame                                 gst-plugins-good, ffmpeg, vlc
-uasm                                    7zip
 uchardet                                mpv
-udisks                                  solid
-umockdev                                libusb, libgudev, upower, xdg-desktop-portal
-unbound                                 gnutls
-uniconvertor                            imagemagick
 unixodbc                                openldap, qt5-components, qt6
 unrar
-upower                                  solid, lxqt-powermanagement
-usbredir                                qemu, spice-gtk
+upower
+usbredir                                spice-gtk, qemu
 usbutils
-utah-raster-toolkit                     imagemagick
 utfcpp                                  taglib
 util-macros                             xorgproto, xbitmaps
-v4l-utils                               gst-plugins-good, ffmpeg, vlc, gegl, pipewire
-vala                                    librsvg, libsoup2, libsoup3, libxklavier, libsecret, gcr3, gcr4, libadwaita, gexiv2, vte3, spice-gtk, gtk-vnc, libvirt-glib, gtksourceview4, gegl, libportal
-valgrind                                libtasn1, nettle, libidn, libseccomp, gnutls, libpsl, wget, curl, libksba, git, lvm2, gcc, llvm, dbus, elogind, ruby, cairo, libdrm, mesa, gstreamer, flac, pulseaudio, mit-kerberos-v5, gst-plugins-base, gst-plugins-good, gst-plugins-bad, gst-plugins-ugly, libevdev, libinput, libsecret, gcr3, gcr4, xterm, python3, gtksourceview4, pipewire
-vcdimager                               vlc
-vde2                                    qemu
-vdo                                     lvm2
+v4l-utils                               gst-plugins-good, ffmpeg, vlc, gegl
+vala                                    librsvg, libsoup2, libsoup3, libxklavier, libsecret, gcr3, gcr4, libadwaita, gexiv2, vte3, spice-gtk, gtk-vnc, libvirt-glib, gtksourceview4, gegl
 vifm
 vim                                     fcron
 virt-manager
 vlc
-vo-aac                                  gst-plugins-bad
-vo-aaenc                                ffmpeg
-vo-amrwb                                gst-plugins-bad
-vo-amrwbenc                             ffmpeg
 vte3                                    qemu
 vulkan-headers                          vulkan-loader
-vulkan-loader                           mesa, sdl3, gst-plugins-bad, gtk4, gtkmm4, libplacebo, ffmpeg, mpv, pipewire
+vulkan-loader                           mesa, sdl3, gtk4, gtkmm4, libplacebo, ffmpeg, mpv
 w3m                                     xmlto, docbook-utils, xorg-libraries, xdg-utils, babl, gegl
-wasm-micro-runtime                      harfbuzz
-wavpack                                 gst-plugins-good
-wayland                                 libva, wayland-protocols, vulkan-loader, libxkbcommon, gtk+3, gst-plugins-good, gst-plugins-bad, qt5-components, qt6
-wayland-protocols                       mesa, libxkbcommon, gtk+3, sdl3, gst-plugins-base, gtk4, xwayland
-weasyprint                              vala
-webkitgtk                               zenity
-webrtc-audio-processing                 pulseaudio
-weston                                  xwayland
 wget                                    vim, openjdk, imagemagick
-which                                   libseccomp, boost, lvm2, freetype, libvpx, nodejs, openjdk
+which                                   libseccomp, boost, lvm2, libvpx, nodejs, openjdk
 whois
-wildmidi                                gst-plugins-bad
-wine                                    python3-glad
-wiredtiger                              openldap
 wireless-tools
-wireplumber                             pipewire
 wpa-supplicant
-wpe-webkit                              gst-plugins-bad
-wpebackend-fdo                          gst-plugins-bad
-wstest                                  libsoup2, libsoup3
-x264                                    gst-plugins-ugly, ffmpeg, vlc
-x265                                    gst-plugins-bad, ffmpeg
+x264                                    ffmpeg, vlc
+x265                                    ffmpeg
 xbanish
 xbitmaps                                xorg-applications
 xcb-proto                               libxcb
@@ -961,47 +434,27 @@ xcb-util-renderutil                     qt5-components, qt6, xorg-server, i3
 xcb-util-wm                             qt5-components, qt6, xorg-server, i3
 xcb-util-xrm                            i3
 xclip                                   password-store
-xclock                                  xinit
 xcursor-themes                          xorg-fonts, dejavu-fonts-ttf, liberation-fonts-ttf
-xdg-desktop-portal                      libadwaita, flameshot, libportal, xdg-desktop-portal-lxqt
-xdg-desktop-portal-gnome                libportal, xdg-desktop-portal
-xdg-desktop-portal-gtk                  libportal, xdg-desktop-portal
-xdg-desktop-portal-lxqt                 libportal, xdg-desktop-portal
-xdg-desktop-portal-wlr                  xdg-desktop-portal
-xdg-user-dirs                           lxqt-session
-xdg-utils                               cups, vlc, gimp, imagemagick, menu-cache
-xerces2-java                            docbook-xsl
-xfsprogs                                lvm2
+xdg-user-dirs
+xdg-utils                               cups, vlc, gimp, imagemagick
 xinit
 xkeyboard-config                        libxkbcommon, xorg-server
-xmlto                                   opensp, git, nasm, xorgproto, libxdmcp, xorg-libraries, dbus, shared-mime-info, wayland, giflib, alsa-utils, xdg-utils, xwayland, xorg-server, i3
-xmltoman                                pipewire
-xorg-applications                       xkeyboard-config, xcursor-themes, adobe-source-code-pro-font-otf, dejavu-fonts-ttf, freefont, liberation-fonts-ttf, noto-color-emoji-ttf, noto-fonts-ttf, opendesktop-fonts-ttf, luit, xdg-utils, xwayland
+xmlto                                   opensp, git, nasm, xorgproto, libxdmcp, xorg-libraries, dbus, shared-mime-info, giflib, alsa-utils, xdg-utils, xorg-server, i3
+xorg-applications                       xkeyboard-config, xcursor-themes, adobe-source-code-pro-font-otf, dejavu-fonts-ttf, freefont, liberation-fonts-ttf, noto-color-emoji-ttf, noto-fonts-ttf, opendesktop-fonts-ttf, luit, xdg-utils
 xorg-cf-files                           imake
 xorg-evdev-driver
-xorg-fonts                              aalib, xwayland, xorg-server
-xorg-libinput-driver                    xorg-server, lxqt-config
-xorg-libraries                          dbus, tk, at-spi2-core, cairo, pango, libdrm, vulkan-loader, mesa, xkeyboard-config, pulseaudio, sdl3, aalib, gst-plugins-base, qt5-components, qt6, libxklavier, startup-notification, fltk, imlib2, xinit, xclip, xsel, python3-glad, openjdk, slop, maim, imagemagick, conky, pipewire, kwindowsystem
+xorg-fonts                              aalib, xorg-server
+xorg-libinput-driver                    xorg-server
+xorg-libraries                          dbus, tk, at-spi2-core, cairo, pango, libdrm, vulkan-loader, mesa, xkeyboard-config, pulseaudio, sdl3, aalib, gst-plugins-base, qt5-components, qt6, libxklavier, startup-notification, fltk, imlib2, xinit, xclip, xsel, clipnotify, python3-glad, openjdk, slop, imagemagick
 xorg-server                             libxkbcommon, xorg-libinput-driver, xorg-evdev-driver
-xorg-sgml-doctools                      libxdmcp, xorg-server
 xorgproto                               libxau, libxdmcp, maim
 xsel                                    dmenu, clipmenu
-xterm                                   xinit, imagemagick, libqtxdg
+xterm                                   xinit, imagemagick
 xvid                                    ffmpeg
-xwayland                                libxkbcommon
-xxhash                                  rsync, dav1d, libplacebo
 xxkb
 yasm                                    tmux, libjpeg-turbo, libvpx, mit-kerberos-v5, libaom, xvid
-yelp-tools                              dbus
-ypbind                                  dhcpcd
-z3                                      llvm
-zapping-vbi                             vlc
-zbar                                    gst-plugins-bad
 zen-browser
-zenity
+zenity                                  bumblebee-status
 zip                                     docbook-xsl, llvm, openjdk
-zsh                                     elogind
-zvbi                                    gst-plugins-bad, ffmpeg
-zxing-cpp                               gst-plugins-bad
 
 # vim:ft=conf nowrap

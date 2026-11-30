@@ -2,10 +2,10 @@
 
 PRGNAME="openoffice"
 ARCH_NAME="Apache_OpenOffice"
-# смотрим файл в исходном архиве и устанавливаем переменную BUILD_ID:
+# Смотрим файл в исходном архиве и устанавливаем переменную BUILD_ID.
 #     ru/RPMS/desktop-integration/
-#         openoffice${VERSION}-freedesktop-menus-${VERSION}-9816.noarch.rpm
-BUILD_ID="9816"
+#         openoffice${VERSION}-freedesktop-menus-${VERSION}-9818.noarch.rpm
+BUILD_ID="9818"
 
 ### OpenOffice (a full-featured open-source office suite)
 # Бесплатный кроссплатформенный офисный пакет с открытым исходным кодом,
@@ -47,10 +47,10 @@ find -L . \
     \( -perm 666 -o -perm 664 -o -perm 640 -o -perm 600 -o -perm 444 \
     -o -perm 440 -o -perm 400 \) -exec chmod 644 {} \+
 
-# нам не нужен onlineupdate
+# Нам не нужен onlineupdate.
 rm -vf ./*onlineupdate*.rpm
 
-# извлечем все .rpm архивы
+# Извлечем все .rpm архивы.
 for FILE in *.rpm ; do
     rpm2cpio < "${FILE}" | cpio -imdv
 done
@@ -63,24 +63,22 @@ cd .. || exit 1
 mv opt "${TMP_DIR}"
 cd "${TMP_DIR}" || exit 1
 
-# ссылки в /usr/bin на реальные бинарники
+# Ссылки в /usr/bin на реальные бинарники.
 MAJVER=$(echo "${VERSION}" | cut -d . -f 1)
-cd usr/bin/ || exit 1
+pushd usr/bin/ || exit 1
 for FILE in sbase scalc sdraw simpress smath soffice spadmin swriter unopkg ; do
     rm -f "${FILE}"
     ln -sfv "../../opt/${PRGNAME}${MAJVER}/program/${FILE}" "open-${FILE}"
 done
-# shellcheck disable=SC2164
-cd -
+popd || exit 1
 
-# исправим скрипты, чтобы они не конфликтовали с другими производными soffice
-cd "opt/${PRGNAME}${MAJVER}/program" || exit 1
+# Исправим скрипты, чтобы они не конфликтовали с другими производными soffice.
+pushd "opt/${PRGNAME}${MAJVER}/program" || exit 1
 for FILE in sbase scalc sdraw simpress smath spadmin swriter unopkg; do
     sed -i 's/soffice/open-soffice/' "${FILE}"
 done
 ln -sv soffice.bin open-soffice.bin
-# shellcheck disable=SC2164
-cd -
+popd || exit 1
 
 cat << EOF > "usr/bin/${PRGNAME}${MAJVER}"
 #!/bin/sh
@@ -88,16 +86,16 @@ cat << EOF > "usr/bin/${PRGNAME}${MAJVER}"
 EOF
 chmod 755 "usr/bin/${PRGNAME}${MAJVER}"
 
-# desktop files
+# .desktop
 for APP in base calc draw impress math writer; do
     cp -av "opt/${PRGNAME}${MAJVER}/share/xdg/${APP}.desktop" \
         "usr/share/applications/open-${APP}.desktop"
 done
 
-# menu icons
+# Menu, icons.
 cp -R "${SOURCEDIR}/desktop-integration/usr/share/icons" "${TMP_DIR}/usr/share/"
-# по умолчанию меню отдельное, т.е. writer, math и т.д. Сделаем вложенное
-# раскрывающееся меню Office, в нем OpenOffice а уже в нем writer, math ...
+# По умолчанию меню раздельное, т.е. writer, math и т.д. Сделаем вложенное
+# раскрывающееся меню Office, в нем OpenOffice, а уже в нем writer, math ...
 # https://slackalaxy.com/wp-content/uploads/2021/08/spg5.png
 mkdir -p etc/xdg/menus/applications-merged
 cp "${SOURCES}/${PRGNAME}.menu" etc/xdg/menus/applications-merged
@@ -105,14 +103,14 @@ cp "${SOURCES}/${PRGNAME}.menu" etc/xdg/menus/applications-merged
 mkdir -p usr/share/desktop-directories
 cp "${SOURCES}/${PRGNAME}.directory" usr/share/desktop-directories
 
-# категория в файлах .desktop закомментируем, чтобы избежать дублирования
+# Categories в файлах .desktop закомментируем, чтобы избежать дублирования.
 sed -i "s:Categories:#Categories:" usr/share/applications/*.desktop
 
-# удалим бесполезную документацию
+# Удалим бесполезную документацию.
 rm -rf "opt/${PRGNAME}${MAJVER}"/{readmes,share/readme}
 rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}
 
-# fix permissions
+# Fix permissions.
 find "${TMP_DIR}" '(' -name "*.so" -o -name "*.so.*" ')' -exec chmod +x {} \+
 chmod -R u+rw,go+r-w,a-s .
 

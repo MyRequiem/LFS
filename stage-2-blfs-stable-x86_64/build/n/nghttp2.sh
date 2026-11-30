@@ -11,13 +11,8 @@ PRGNAME="nghttp2"
 # Recommended: libxml2
 # Optional:    --- используются при сборке полного пакета, а не только основных библиотек ---
 #              c-ares
-#              jansson
 #              libevent
-#              python3-sphinx
-#              jemalloc         (https://jemalloc.net/)
-#              libev            (software.schmorp.de/pkg/libev.html)
-#              mruby            (https://mruby.org/)
-#              spdylay          (https://tatsuhiro-t.github.io/spdylay/)
+#              libev
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                  || exit 1
@@ -26,8 +21,8 @@ source "${ROOT}/unpack_source_archive.sh" "${PRGNAME}" || exit 1
 TMP_DIR="${BUILD_DIR}/package-${PRGNAME}-${VERSION}"
 mkdir -pv "${TMP_DIR}"
 
-# собираем только libnghttp2 (без этого параметра создаются примеры приложений,
-# привязки Python и библиотека C++ asio)
+# Собираем только libnghttp2 (без этого параметра создаются примеры приложений,
+# привязки Python и библиотека C++ asio).
 #    --enable-lib-only
 ./configure           \
     --prefix=/usr     \
@@ -39,10 +34,11 @@ make || exit 1
 # make check
 make install DESTDIR="${TMP_DIR}"
 
-rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help}
+rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}
 
 source "${ROOT}/stripping.sh"      || exit 1
 source "${ROOT}/update-info-db.sh" || exit 1
+source "${ROOT}/clean-locales.sh"  || exit 1
 /bin/cp -vpR "${TMP_DIR}"/* /
 
 cat << EOF > "/var/log/packages/${PRGNAME}-${VERSION}"

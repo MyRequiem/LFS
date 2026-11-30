@@ -12,7 +12,6 @@ PRGNAME="gst-plugins-base"
 
 # Required:    gstreamer
 # Recommended: alsa-lib
-#              cdparanoia-III         (для сборки cdda плагина)
 #              glib
 #              iso-codes
 #              libgudev
@@ -22,18 +21,12 @@ PRGNAME="gst-plugins-base"
 #              libvorbis
 #              mesa
 #              pango
-#              wayland-protocols
 #              xorg-libraries
 # Optional:    graphene
-#              gtk+3                  (для сборки примеров)
+#              gtk+3            (для сборки примеров)
 #              opus
 #              sdl2-compat
-#              valgrind
-#              python3-hotdoc         (https://pypi.org/project/hotdoc/)
-#              libtheora              (https://www.theora.org/)
-#              libvisual              (http://libvisual.org/)
-#              orc                    (https://gstreamer.freedesktop.org/src/orc/)
-#              tremor                 (https://wiki.xiph.org/Tremor)
+#              orc
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                  || exit 1
@@ -42,15 +35,11 @@ source "${ROOT}/unpack_source_archive.sh" "${PRGNAME}" || exit 1
 TMP_DIR="${BUILD_DIR}/package-${PRGNAME}-${VERSION}"
 mkdir -pv "${TMP_DIR}"
 
-# удалим нерабочий тест
-sed -i '/tcase_add_test (tc_chain, test_reorder_buffer);/d' \
-    tests/check/libs/gstglcolorconvert.c || exit 1
-
 mkdir build
 cd build || exit 1
 
-# не позволяем мезону загружать любые дополнительные зависимости, которые не
-# установлены в системе
+# Не позволяем meson загружать любые дополнительные зависимости, которые не
+# установлены в системе.
 #    --wrap-mode=nodownload
 meson setup ..             \
     --prefix=/usr          \
@@ -62,7 +51,7 @@ meson setup ..             \
 
 ninja || exit 1
 
-# тесты проводятся в графической среде
+# Тесты проводятся в графической среде.
 # ninja test
 
 DESTDIR="${TMP_DIR}" ninja install

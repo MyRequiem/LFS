@@ -10,7 +10,7 @@ PRGNAME="dav1d"
 
 # Required:    no
 # Recommended: nasm
-# Optional:    xxhash    (https://xxhash.com/)
+# Optional:    no
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                  || exit 1
@@ -22,9 +22,10 @@ mkdir -pv "${TMP_DIR}"
 mkdir build
 cd build || exit 1
 
-meson setup ..    \
-    --prefix=/usr \
-    --buildtype=release || exit 1
+meson setup ..          \
+    --prefix=/usr       \
+    --buildtype=release \
+    --wrap-mode=nofallback || exit 1
 
 ninja || exit 1
 # ninja test

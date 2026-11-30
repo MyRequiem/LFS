@@ -1,5 +1,275 @@
++==========================+
+[30.11.2026]
+* BLFS: Released version 13.1.
+*   This release features Linux kernel 7.1.12.
+*   Toolchain components include GCC 16.2.0, Glibc 2.44, and Binutils 2.47.
++==========================+
+[30.11.2026]
+* BLFS: Upgraded the tmux package from 3.7c to 3.8.
+* BLFS: Upgraded the rclone package from 1.75.1 to 1.76.0.
+* BLFS: Upgraded the vifm package from 0.14.4 to 0.14.5.
+* BLFS: Upgraded the vim package from 9.2.1355 to 9.2.1434.
+* BLFS: Removed the sysstat package.
+[29.11.2026]
+* BLFS: Removed the LXQt Desktop Environment.
+* BLFS: Removed the conky package.
+[28.11.2026]
+* BLFS: Upgraded the openoffice package from 4.1.16 to 4.1.17.
+* BLFS: Upgraded the hwinfo package from 25.4 to 26.0.
+* BLFS: Upgraded the hstr package from 3.2 to 3.3.
+* BLFS: Upgraded the imagemagick package from 7.1.2_13 to 7.1.2_36.
+* BLFS: Upgraded the gimp package from 3.2.4 to 3.2.8.
+[27.11.2026]
+* BLFS: Added the package intltool (v0.51.0).
+* BLFS: Upgraded the gegl package from 0.4.70 to 0.4.72.
+* BLFS: Upgraded the babl package from 0.1.126 to 0.1.128.
+* BLFS: Upgraded the poppler package from 26.06.0 to 26.11.0.
+* BLFS: Upgraded the gpgmepp package from 2.0.0 to 2.2.0.
+* BLFS: Upgraded the exim package from 4.99.1 to 4.100.2.
+[23.11.2026]
+* BLFS: Upgraded the usbutils package from 019 to 020.
+* BLFS: Upgraded the jq package from 1.8.1 to 1.8.2.
+* BLFS: Removed the flameshot package.
+* BLFS: Removed the md4c package.
+* BLFS: Upgraded the openjdk package from 25.0.2_b10_lts to 25.0.5.1_b2_lts.
+* BLFS: Upgraded the nodejs package from 24.16.0 to 26.13.1.
+[22.11.2026]
+* BLFS: Upgraded the c-ares package from 1.34.6 to 1.34.9.
+* BLFS: Upgraded the python3-build package from 1.5.0 to 1.6.1.
+* BLFS: Upgraded the python3-importlib-metadata package from 9.0.0 to 10.2.0.
+* BLFS: Added the package python3-lazy-importer (v0.1.0).
+* BLFS: Upgraded the python3-zipp package from 4.1.0 to 4.1.2.
+* BLFS: Upgraded the python3-installer package from 1.0.1 to 1.1.0.
+* BLFS: Upgraded the python3-libvirt package from 12.4.0 to 12.9.0.
+* BLFS: Upgraded the pycurl package from 7.46.0 to 7.49.0.
+* BLFS: Upgraded the gtk-vnc package from 1.5.0 to 1.6.0.
+* BLFS: Upgraded the osinfo-db package from 20251212 to 20260812.
+* BLFS: Upgraded the libvirt package from 11.10.0 to 12.9.0.
+* BLFS: Upgraded the libnftnl package from 1.3.1 to 1.3.2.
+* BLFS: Upgraded the qemu package from 11.0.1 to 11.1.3.
+* BLFS: Upgraded the spice-gtk package from 0.42 to 0.43.
+[21.11.2026]
+* BLFS: Upgraded the python3-pyparsing package from 3.3.2 to 3.3.3.
+* BLFS: Upgraded the libslirp package from 4.9.3 to 4.9.7.
+* BLFS: Upgraded the vte3 package from 0.84.0 to 0.84.1.
+* BLFS: Upgraded the simdutf package from 9.0.0 to 9.4.0.
+* BLFS: Upgraded the fast-float package from 8.2.6 to 8.3.3.
+* BLFS: Upgraded the swig package from 4.4.1 to 4.5.1.
+* BLFS: Upgraded the android-tools package from 35.0.2 to 37.0.0p1.
+* BLFS: Upgraded the fmt package from 12.1.0 to 12.2.1
+* BLFS: Upgraded the vlc package from 3.0.23 to 3.0.24.
+* BLFS: Upgraded the mpv package from 0.41.0 to 0.42.0.
+* BLFS: Upgraded the ffmpeg package from 8.1.1 to 9.0.2.
+* BLFS: Upgraded the libplacebo package from 7.360.1 to 7.387.0.
+* BLFS: Upgraded the fdk-aac package from 2.0.3 to 3.0.0.
+* BLFS: Upgraded the libass package from 0.17.4 to 0.17.5.
+[19.11.2026]
+* BLFS: Upgraded the fcron package from 3.4.0 to 3.4.1.
+* BLFS: Upgraded the gexiv2 package from 0.16.0 to 0.16.2.
+[18.11.2026]
+* BLFS: Upgraded the exiv2 package from 0.28.8 to 0.28.9.
+* BLFS: Upgraded the inih package from 62 to 63.
+* BLFS: Upgraded the nss package from 3.124 to 3.133.
+* BLFS: Upgraded the nspr package from 4.39 to 4.40.
+[17.11.2026]
+* BLFS: Upgraded the libadwaita package from 1.9.0 to 1.9.3.
+* BLFS: Upgraded the appstream package from 1.1.2 to 1.2.3.
+* BLFS: Upgraded the libxmlb package from 0.3.26 to 0.3.30.
+* BLFS: Upgraded the gsimplecal package from 2.5.2 to 2.5.4.
+* BLFS: Upgraded the vim package from 9.2.1225 to 9.2.1355.
+[11.11.2026]
+* BLFS: Upgraded the vim package from 9.2.1036 to 9.2.1225.
+* BLFS: Upgraded the lsof package from 4.99.6 to 4.99.7.
+[10.11.2026]
+* BLFS: Upgraded the perl-io-socket-ssl package from 2.098 to 2.099.
+* BLFS: Upgraded the perl-uri package from 5.34 to 5.40.
+* BLFS: Upgraded the perl-business-isbn package from 3.013 to 3.014.
+* BLFS: Upgraded the perl-business-isbn-data package from 20260311.001 to 20260617.001.
+* BLFS: Upgraded the perl-net-ssleay package from 1.94 to 1.96.
+* BLFS: Upgraded the feh package from 3.12.1 to 3.13.1.
+[09.11.2026]
+* BLFS: Upgraded the xorg-server package from 21.1.22 to 21.1.25.
+* BLFS: Upgraded the python3-attrs package from 25.4.0 to 26.1.0.
+* BLFS: Upgraded the xterm package from 410 to 412.
+* BLFS: Upgraded the luit package from 20250912 to 20260907.
+* BLFS: Upgraded the noto-fonts-ttf package from 2026.05.01 to 2026.11.01.
+* BLFS: Upgraded the noto-color-emoji-ttf package from 2.051 to 18.0.
+* BLFS: Changed adobe-source-code-pro-font-otf package version from 1.026 to 2.042R_u.
+[08.11.2026]
+* BLFS: Upgraded the xstdcmap package from 1.0.5 to 1.0.6 (part of xorg-applications package).
+* BLFS: Upgraded the xlsfonts package from 1.0.8 to 1.0.9 (part of xorg-applications package).
+* BLFS: Upgraded the xkbprint package from 1.0.7 to 1.0.8 (part of xorg-applications package).
+* BLFS: Upgraded the xfontsel package from 1.1.1 to 1.1.2 (part of xorg-applications package).
+* BLFS: Upgraded the xfd package from 1.1.5 to 1.1.6 (part of xorg-applications package).
+* BLFS: Upgraded the xclipboard package from 1.1.5 to 1.1.6 (part of xorg-applications package).
+* BLFS: Upgraded the xwud package from 1.0.7 to 1.0.8 (part of xorg-applications package).
+* BLFS: Upgraded the xwininfo package from 1.1.6 to 1.1.7 (part of xorg-applications package).
+* BLFS: Upgraded the xwd package from 1.0.9 to 1.0.10 (part of xorg-applications package).
+* BLFS: Upgraded the xvinfo package from 1.1.5 to 1.1.6 (part of xorg-applications package).
+* BLFS: Upgraded the xsetroot package from 1.1.3 to 1.1.4 (part of xorg-applications package).
+* BLFS: Upgraded the xset package from 1.2.5 to 1.2.6 (part of xorg-applications package).
+* BLFS: Upgraded the xrefresh package from 1.1.0 to 1.1.1 (part of xorg-applications package).
+* BLFS: Upgraded the xrdb package from 1.2.2 to 1.2.3 (part of xorg-applications package).
+* BLFS: Upgraded the xpr package from 1.2.0 to 1.2.1 (part of xorg-applications package).
+* BLFS: Upgraded the xmodmap package from 1.0.11 to 1.0.12 (part of xorg-applications package).
+* BLFS: Upgraded the xlsclients package from 1.1.5 to 1.1.6 (part of xorg-applications package).
+* BLFS: Upgraded the xlsatoms package from 1.1.4 to 1.1.5 (part of xorg-applications package).
+* BLFS: Upgraded the xkbutils package from 1.0.6 to 1.0.7 (part of xorg-applications package).
+* BLFS: Upgraded the xev package from 1.2.6 to 1.2.7 (part of xorg-applications package).
+* BLFS: Upgraded the pangomm25 package from 2.56.1 to 2.58.0.
+* BLFS: Upgraded the cairomm118 package from 1.18.0 to 1.18.1.
+* BLFS: Upgraded the glibmm28 package from 2.86.0 to 2.88.1.
+* BLFS: Upgraded the gtkmm3 package from 3.24.10 to 3.24.11.
+* BLFS: Upgraded the pangomm24 package from 2.46.4 to 2.46.5.
+* BLFS: Upgraded the cairomm114 package from 1.14.5 to 1.14.6.
+* BLFS: Upgraded the atkmm22 package from 2.28.4 to 2.28.5.
+* BLFS: Upgraded the glibmm26 package from 2.66.8 to 2.66.10.
+* BLFS: Upgraded the imlib2 package from 1.12.6 to 1.12.7.
+* BLFS: Upgraded the alsa-utils package from 1.2.15.2 to 1.2.16.
+* BLFS: Upgraded the dialog package from 1.3_20260107 to 1.3_20260721.
+* BLFS: Upgraded the libtirpc package from 1.3.7 to 1.3.8.
+* BLFS: Upgraded the gnome-keyring package from 50.0 to 51.1.
+* BLFS: Upgraded the gcr4 package from 4.4.0.1 to 4.4.1.
+* BLFS: Upgraded the libsecret package from 0.21.7 to 0.21.8.2.
+* BLFS: Downgraded the fltk package from 1.4.5 to 1.3.11.
+[07.11.2026]
+* BLFS: Removed the wireplumber package.
+* BLFS: Removed the pipewire package.
+[01.11.2026]
+* BLFS: Upgraded the oxygen-icons package from 6.1.0 to 6.29.0.
+* BLFS: Upgraded the extra-cmake-modules package from 6.26.0 to 6.29.0.
+* BLFS: Upgraded the upower package from 1.91.2 to 1.91.5.
+* BLFS: Upgraded the qt6 package from 6.11.0 to 6.12.0.
+* BLFS: Upgraded the protobuf package from 34.1 to 36.2.
+* BLFS: Upgraded the abseil-cpp package from 20260107.1 to 20260817.0.
+[31.10.2026]
+* BLFS: Upgraded the qt5-components package from 5.15.18 to 5.15.19.
+* BLFS: Upgraded the libinput package from 1.31.1 to 1.32.0.
+* BLFS: Upgraded the libevdev package from 1.13.6 to 1.14.0.
+[30.10.2026]
+* BLFS: Upgraded the gtk4 package from 4.22.3 to 4.22.4.
+* BLFS: Removed the gst-plugins-ugly package.
+* BLFS: Removed the gst-plugins-bad package.
+* BLFS: Upgraded the gst-plugins-good package from 1.28.2 to 1.28.8.
+* BLFS: Upgraded the gst-plugins-base package from 1.28.2 to 1.28.8.
+* BLFS: Upgraded the faad2 package from 2.11.2 to 2.11.4.
+* BLFS: Upgraded the taglib package from 2.3 to 2.3.2.
+* BLFS: Upgraded the utfcpp package from 4.1.1 to 4.2.1.
+* BLFS: Upgraded the glslc package from 2026.1 to 2026.4.
+* BLFS: Upgraded the libaom package from 3.13.3 to 3.15.2.
+* BLFS: Upgraded the libsoup3 package from 3.6.6 to 3.8.1.
+* BLFS: Upgraded the brotli package from 1.2.0 to 1.2.1.
+* BLFS: Upgraded the glib-networking package from 2.80.1 to 2.90.1.
+[29.10.2026]
+* BLFS: Upgraded the x265 package from 4.1 to 4.3.
+* BLFS: Upgraded the mpg123 package from 1.33.4 to 1.33.7.
+* BLFS: Upgraded the sdl2-compat package from 2.32.66 to 2.32.74.
+[25.10.2026]
+* BLFS: Upgraded the sdl3 package from 3.4.4 to 3.4.18.
+* BLFS: Added the package perl-xml-parser (v2.59).
+* BLFS: Added the package perl-file-sharedir (v1.118).
+* BLFS: Added the package perl-file-sharedir-install (v0.14).
+* BLFS: Added the package perl-class-inspector (v1.36).
+[24.10.2026]
+* BLFS: Upgraded the orc package from 0.4.42 to 0.4.44.
+* BLFS: Upgraded the alsa-lib package from 1.2.15.3 to 1.2.16.1.
+* BLFS: Upgraded the gstreamer package from 1.28.2 to 1.28.8.
+* BLFS: Upgraded the libvpx package from 1.16.0 to 1.17.0.
+* BLFS: Upgraded the adwaita-icon-theme package from 49.0 to 51.0.
+* BLFS: Upgraded the python3-pygobject3 package from 3.56.2 to 3.58.1.
+* BLFS: Upgraded the python3-pycairo package from 1.29.0 to 1.29.2.
+* BLFS: Upgraded the libxkbcommon package from 1.13.0 to 1.13.2.
+* BLFS: Upgraded the xkeyboard-config package from 2.47 to 2.48.
+[23.10.2026]
+* BLFS: Upgraded the libva-utils package from 2.23.0 to 2.24.0.
+* BLFS: Removed the libei package.
+* BLFS: Removed the kwayland package.
+* BLFS: Removed the plasma-wayland-protocols package.
+* BLFS: Removed the xwayland package.
+* BLFS: Removed the wayland-protocols package.
+* BLFS: Removed the wayland package.
+[22.10.2026]
+* BLFS: Upgraded the mesa package from 26.0.1 to 26.2.3.
+* BLFS: Upgraded the libclc package from 22.1.0 to 23.1.0.
+* BLFS: Upgraded the rust-bindgen package from 0.72.1 to 0.73.2.
+* BLFS: Upgraded the cbindgen package from 0.29.2 to 0.29.4.
+* BLFS: Upgraded the glslang package from 16.2.0 to 16.6.0.
+* BLFS: Upgraded the vulkan-loader package from 1.4.341 to 1.4.363.0.
+* BLFS: Upgraded the vulkan-headers package from 1.4.341 to 1.4.363.0.
+[16.10.2026]
+* BLFS: Upgraded the spirv-llvm-translator package from 22.1.1 to 23.1.2.
+* BLFS: Upgraded the spirv-tools package from 1.4.341.0 to 1.4.363.0.
+* BLFS: Upgraded the spirv-headers package from 1.4.341.0 to 1.4.363.0.
+* BLFS: Upgraded the cmake package from 4.4.3 to 4.4.4.
+[15.10.2026]
+* BLFS: Upgraded the libva package from 2.23.0 to 2.24.1.
+* BLFS: Upgraded the lcms2 package from 2.18 to 2.19.1.
+* BLFS: Removed the bubblewrap package.
+* BLFS: Upgraded the libdrm package from 2.4.131 to 2.4.134.
+[14.10.2026]
+* BLFS: Upgraded the librsvg package from 2.62.1 to 2.63.2.
+* BLFS: Upgraded the dav1d package from 1.5.3 to 1.5.4.
+* BLFS: Upgraded the gdk-pixbuf package from 2.44.6 to 2.44.8.
+* BLFS: Upgraded the libtiff package from 4.7.1 to 4.7.2.
+* BLFS: Upgraded the pango package from 1.57.1 to 1.58.2.
+* BLFS: Upgraded the cairo package from 1.18.4 to 1.18.6.
+* BLFS: Upgraded the shared-mime-info package from 2.4 to 2.5.1.
+* BLFS: Upgraded the at-spi2-core package from 2.60.0 to 2.62.1.
+* BLFS: Upgraded the gsettings-desktop-schemas package from 49.1 to 51.0.
+* BLFS: Upgraded the ruby package from 4.0.2 to 4.0.7.
+* BLFS: Upgraded the tk package from 8.6.17 to 8.6.18.
+[13.10.2026]
+* BLFS: Upgraded the python3-meson package from 0.19.0 to 0.20.0.
+* BLFS: Upgraded the python3-pyproject-metadata package from 0.11.0 to 0.12.1.
+* BLFS: Upgraded the patchelf package from 0.18.0 to 0.19.2.
+* BLFS: Upgraded the dbus-glib package from 0.114 to 0.116.
+* BLFS: Upgraded the libXi package from 1.8.2 to 1.8.3 (part of xorg-libraries package).
+* BLFS: Upgraded the libXfont2 package from 2.0.7 to 2.0.9 (part of xorg-libraries package).
+* BLFS: Upgraded the libXpm package from 3.5.18 to 3.5.19 (part of xorg-libraries package).
+* BLFS: Upgraded the fontconfig package from 2.17.1 to 2.18.3.
+* BLFS: Upgraded the harfbuzz package from 14.1.0 to 14.6.0.
+* BLFS: Upgraded the xorgproto package from 2025.1 to 2026.1.
+* BLFS: Upgraded the gpgme package from 2.0.1 to 2.2.0.
+[12.10.2026]
+* BLFS: Upgraded the elogind package from 255.22 to 257.16.
+* BLFS: Upgraded the lnav package from 0.13.2 to 0.14.1.
+* BLFS: Upgraded the cargo-c package from 0.10.21 to 0.10.25.
+* BLFS: Upgraded the rustc package from 1.94.0 to 1.99.0.
+* BLFS: Upgraded the bind-utils package from 9.20.20 to 9.20.29.
+* BLFS: Upgraded the liburcu package from 0.15.6 to 0.15.7.
+* BLFS: Upgraded the libjpeg-turbo package from 3.1.4.1 to 3.2.0.
+[11.10.2026]
+* BLFS: Upgraded the nasm package from 3.01 to 3.02.
+* BLFS: Upgraded the json-c package from 0.18 to 0.19.
++--------------------------+
+[06.10.2026]
+* BLFS: Upgraded the llvm package from 22.1.0 to 23.1.0.
+* BLFS: Upgraded the rsync package from 3.4.1 to 3.5.1.
++--------------------------+
+[05.10.2026]
+* BLFS: Upgraded the python3-requests package from 2.32.5 to 2.34.2.
+* BLFS: Upgraded the python3-urllib3 package from 2.6.3 to 2.7.0.
+* BLFS: Upgraded the python3-idna package from 3.11 to 3.18.
+* BLFS: Upgraded the python3-charset-normalizer package from 3.4.4 to 3.4.7.
+* BLFS: Upgraded the python3-pygments package from 2.20.0 to 2.21.0.
+* BLFS: Upgraded the python3-hatchling package from 1.28.0 to 1.32.0.
+* BLFS: Upgraded the python3-trove-classifiers package from 2026.1.14.14 to 2026.6.1.19.
+* BLFS: Added the package python3-tomlkit (v0.15.1).
+* BLFS: Added the package python3-poetry-core (v2.4.1).
++--------------------------+
+[04.10.2026]
+* BLFS: Removed the python3-editables package.
+* BLFS: Upgraded the python3-setuptools-scm package from 9.2.2 to 10.1.2.
+* BLFS: Added the package python3-vcs-versioning (v2.2.4).
+* BLFS: Upgraded the python3-pathspec package from 1.0.4 to 1.1.1.
+* BLFS: Upgraded the cmake package from 4.3.1 to 4.4.3.
+* BLFS: Upgraded the nghttp2 package from 1.68.1 to 1.70.0.
 +--------------------------+
 [03.10.2026]
+* BLFS: Upgraded the libpng package from 1.6.56 to 1.6.59.
+* BLFS: Upgraded the lvm2 package from 2.03.39 to 2.03.42.
+* BLFS: Upgraded the libuv package from 1.52.1 to 1.53.0.
+* BLFS: Upgraded the fribidi package from 1.0.16 to 1.0.17.
 * BLFS: Upgraded the 7zip package from 26.00 to 26.03.
 +--------------------------+
 [25.09.2026]
@@ -88,22 +358,6 @@
 * LFS: Upgraded the autoconf package from 2.72 to 2.73.
 * BLFS: Upgraded the git package from 2.53.0 to 2.55.0.
 * LFS: Upgraded the vim package from 9.2.0782 to 9.2.1021.
-* BLFS: Removed the perl-xml-parser package.
-* BLFS: Removed the perl-uri package.
-* BLFS: Removed the perl-types-serialiser package.
-* BLFS: Removed the perl-sgmlspm package.
-* BLFS: Removed the perl-net-ssleay package.
-* BLFS: Removed the perl-mime-base32 package.
-* BLFS: Removed the perl-json-xs package.
-* BLFS: Removed the perl-io-socket-ssl package.
-* BLFS: Removed the perl-file-fcntllock package.
-* BLFS: Removed the perl-common-sense package.
-* BLFS: Removed the perl-canary-stability package.
-* BLFS: Removed the perl-business-isbn-data package.
-* BLFS: Removed the perl-business-isbn package.
-* BLFS: Removed the perl-anyevent-i3 package.
-* BLFS: Removed the perl-anyevent package.
-* BLFS: Removed the imagemagick package.
 * LFS: Upgraded the perl package from 5.42.1 to 5.44.0.
 * LFS: Upgraded the less package from 692 to 704.
 * LFS: Upgraded the inetutils package from 2.7 to 2.8.

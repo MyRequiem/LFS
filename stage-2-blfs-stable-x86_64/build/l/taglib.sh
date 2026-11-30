@@ -10,7 +10,7 @@ PRGNAME="taglib"
 # Required:    cmake
 #              utfcpp
 # Recommended: no
-# Optional:    cppunit    (для тестов) https://freedesktop.org/wiki/Software/cppunit/
+# Optional:    no
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                  || exit 1
@@ -22,14 +22,13 @@ mkdir -pv "${TMP_DIR}"
 mkdir build
 cd build || exit 1
 
-cmake                            \
+cmake ..                         \
     -D CMAKE_INSTALL_PREFIX=/usr \
     -D CMAKE_BUILD_TYPE=Release  \
-    -D BUILD_SHARED_LIBS=ON      \
-    .. || exit 1
+    -D BUILD_SHARED_LIBS=ON || exit 1
 
 make || exit 1
-# для тестов требуется пакет cppunit
+# Для тестов требуется пакет cppunit.
 make install DESTDIR="${TMP_DIR}"
 
 rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}

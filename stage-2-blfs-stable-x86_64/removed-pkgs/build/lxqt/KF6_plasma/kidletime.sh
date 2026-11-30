@@ -1,11 +1,11 @@
 #! /bin/bash
 
-PRGNAME="kconfig"
+PRGNAME="kidletime"
 
-### kconfig (access to configuration files)
-# Сервисный компонент для удобной работы с файлами настроек в программной среде
-# KDE. Он обеспечивает автоматическое сохранение, чтение и обновление
-# конфигураций пользовательских приложений.
+### kidletime (report the idle time of users and system)
+# Системный модуль, который незаметно отслеживает время бездействия
+# пользователя за компьютером. Он используется операционной системой для
+# своевременного тушения экрана или перехода в спящий режим.
 
 # Required:    extra-cmake-modules
 #              qt6
@@ -33,7 +33,7 @@ cmake ..                                \
     -D CMAKE_INSTALL_LIBEXECDIR=libexec \
     -D KDE_INSTALL_USE_QT_SYS_PATHS=ON  \
     -D BUILD_TESTING=OFF                \
-    -W no-dev || exit 1
+    -W no-author || exit 1
 
 make || exit 1
 # пакет не имеет набора тестов
@@ -48,9 +48,12 @@ source "${ROOT}/clean-locales.sh"  || exit 1
 
 MAJ_VERSION="$(echo "${VERSION}" | cut -d . -f 1,2)"
 cat << EOF > "/var/log/packages/${PRGNAME}-${VERSION}"
-# Package: ${PRGNAME} (access to configuration files)
+# Package: ${PRGNAME} (report the idle time of users and system)
 #
-# The kconfig package provides access to configuration files
+# KIdleTime is used to report the idle time of users and the system. It is
+# useful not only for determining the current idle time of the PC, but also for
+# getting notified upon idle time events, such as custom timeouts or user
+# activity
 #
 # Home page: https://kde.org/
 # Download:  https://download.kde.org/stable/frameworks/${MAJ_VERSION}/${PRGNAME}-${VERSION}.tar.xz

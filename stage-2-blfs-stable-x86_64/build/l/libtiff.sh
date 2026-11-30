@@ -11,10 +11,7 @@ ARCH_NAME="tiff"
 # Recommended: no
 # Optional:    freeglut         (для сборки утилиты tiffgt)
 #              libjpeg-turbo
-#              python3-sphinx
 #              libwebp
-#              jbig-kit         (http://www.cl.cam.ac.uk/~mgk25/jbigkit/)
-#              lerc             (https://www.osgeo.org/projects/lerc-limited-error-raster-compression/)
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                    || exit 1
@@ -23,14 +20,14 @@ source "${ROOT}/unpack_source_archive.sh" "${ARCH_NAME}" || exit 1
 TMP_DIR="${BUILD_DIR}/package-${PRGNAME}-${VERSION}"
 mkdir -pv "${TMP_DIR}"
 
-mkdir -p libtiff-build
-cd libtiff-build || exit 1
+mkdir -p tiff-build
+cd tiff-build || exit 1
 
-cmake                            \
+cmake ..                         \
     -D CMAKE_INSTALL_PREFIX=/usr \
     -D CMAKE_BUILD_TYPE=Release  \
-    -W no-dev                    \
-    -G Ninja .. || exit 1
+    -W no-author                 \
+    -G Ninja || exit 1
 
 ninja || exit 1
 # ninja test

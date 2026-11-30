@@ -8,14 +8,12 @@ PRGNAME="maim"
 # захватывать регионы экрана, выделенные с помощью утилиты slop.
 
 # Required:    cmake
-#              glm
+#              slop
 #              imlib2
 #              libpng
 #              libwebp
 #              libjpeg-turbo
 #              xorgproto
-#              xorg-libraries
-#              slop
 # Recommended: no
 # Optional:    no
 
@@ -32,7 +30,7 @@ cd build || exit 1
 cmake ..                                \
     -D CMAKE_INSTALL_PREFIX=/usr        \
     -D CMAKE_POLICY_VERSION_MINIMUM=3.5 \
-    -W no-dev || exit 1
+    -W no-author || exit 1
 
 make || exit 1
 make install DESTDIR="${TMP_DIR}"

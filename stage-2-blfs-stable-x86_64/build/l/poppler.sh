@@ -13,6 +13,7 @@ PRGNAME="poppler"
 # Recommended: boost
 #              cairo
 #              gpgmepp
+#              harfbuzz
 #              lcms2
 #              libjpeg-turbo
 #              libpng
@@ -23,7 +24,6 @@ PRGNAME="poppler"
 # Optional:    curl
 #              gdk-pixbuf
 #              git              (для загрузки тестовых файлов)
-#              gtk-doc
 #              gtk+3
 
 ROOT="/root/src/lfs"
@@ -36,23 +36,24 @@ mkdir -pv "${TMP_DIR}"
 mkdir build
 cd build || exit 1
 
-# сообщаем тестовым программам, где находятся вспомогательные файлы
+# Сообщаем тестовым программам, где находятся вспомогательные файлы.
 #    -DTESTDATADIR="${PWD}/testfiles"
-# устанавливаем старые заголовки Xpdf, необходимые для некоторых программ
+# Устанавливаем старые заголовки Xpdf, необходимые для некоторых программ.
 #    -DENABLE_UNSTABLE_API_ABI_HEADERS=ON
-cmake                                     \
+cmake ..                                  \
     -D CMAKE_BUILD_TYPE=Release           \
     -D CMAKE_INSTALL_PREFIX=/usr          \
     -D TESTDATADIR="${PWD}/testfiles"     \
     -D ENABLE_QT5=OFF                     \
+    -D ENABLE_QT6=OFF                     \
     -D ENABLE_UNSTABLE_API_ABI_HEADERS=ON \
-    -G Ninja .. || exit 1
+    -G Ninja || exit 1
 
 ninja || exit 1
 
-### тесты
-# Для тестов необходимы некоторые тестовые наборы, которые можно получить
-# только из git-репозитория:
+### Тесты.
+# Необходимы некоторые тестовые наборы, которые можно получить только из
+# git-репозитория:
 # git clone --depth 1 https://gitlab.freedesktop.org/poppler/test.git testfiles
 #
 # LC_ALL=en_US.UTF-8 ninja test

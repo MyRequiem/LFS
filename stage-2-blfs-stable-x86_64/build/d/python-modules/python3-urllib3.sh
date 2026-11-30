@@ -9,19 +9,7 @@ ARCH_NAME="urllib3"
 
 # Required:    python3-hatch-vcs
 # Recommended: no
-# Optional:    --- для тестов ---
-#              python3-pytest
-#              python3-httpx             (https://pypi.org/project/httpx/)
-#              python3-hypercorn         (https://pypi.org/project/Hypercorn/)
-#              python3-mock              (https://pypi.org/project/mock/)
-#              python3-pysocks           (https://pypi.org/project/PySocks/)
-#              python3-pytest-timeout    (https://pypi.org/project/pytest-timeout/)
-#              python3-dateutil          (https://pypi.org/project/python-dateutil/)
-#              python3-quart             (https://pypi.org/project/Quart/)
-#              python3-quart-trio        (https://pypi.org/project/quart-trio/)
-#              python3-tornado           (https://pypi.org/project/tornado/)
-#              python3-trio              (https://pypi.org/project/trio/)
-#              python3-trustme           (https://pypi.org/project/trustme/)
+# Optional:    no
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                    || exit 1
@@ -46,14 +34,14 @@ pip3 install            \
 
 rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}
 
-# если есть директория ${TMP_DIR}/usr/lib/pythonX.X/site-packages/bin/
+# Если есть директория ${TMP_DIR}/usr/lib/pythonX.X/site-packages/bin/
 # перемещаем ее в ${TMP_DIR}/usr/
 PYTHON_MAJ_VER="$(python3 -V | cut -d ' ' -f 2 | cut -d . -f 1,2)"
 TMP_SITE_PACKAGES="${TMP_DIR}/usr/lib/python${PYTHON_MAJ_VER}/site-packages"
 [ -d "${TMP_SITE_PACKAGES}/bin" ] && \
     mv "${TMP_SITE_PACKAGES}/bin" "${TMP_DIR}/usr/"
 
-# удаляем все скомпилированные байт-коды
+# Удаляем все скомпилированные байт-коды.
 rm -rf "${TMP_DIR}/usr/bin/__pycache__"
 rm -rf "${TMP_SITE_PACKAGES}/__pycache__"
 

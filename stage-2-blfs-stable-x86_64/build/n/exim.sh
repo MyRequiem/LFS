@@ -10,18 +10,12 @@ PRGNAME="exim"
 # Required:    libnsl
 #              perl-file-fcntllock
 # Recommended: no
-# Optional:    tdb                      альтернатива gdbm установленного в LFS (https://sourceforge.net/projects/tdb/)
-#              cyrus-sasl
+# Optional:    cyrus-sasl
 #              libidn
 #              linux-pam
-#              mariadb or mysql         (https://www.mysql.com/)
 #              openldap
 #              gnutls
-#              postgresql
 #              Graphical Environments
-#              heimdal-gssapi           (https://github.com/heimdal/heimdal)
-#              libspf2                  (https://github.com/shevek/libspf2/)
-#              opendmarc                (http://www.trusteddomain.org/opendmarc/)
 
 ### Конфиги
 #    /etc/exim.conf
@@ -36,7 +30,7 @@ TMP_DIR="${BUILD_DIR}/package-${PRGNAME}-${VERSION}"
 MAN="/usr/share/man/man8"
 mkdir -pv "${TMP_DIR}${MAN}"
 
-# перед установкой Exim должны существовать группа и пользователь exim
+# Перед установкой Exim должны существовать группа и пользователь exim.
 ! grep -qE "^exim:" /etc/group  && \
     groupadd -g 31 exim
 
@@ -47,44 +41,42 @@ mkdir -pv "${TMP_DIR}${MAN}"
             -s /bin/false          \
             -u 31 exim
 
-# параметры конфигурации exim определяются в Local/Makefile, который мы
-# создадим из файла конфигурации по умолчанию src/EDITME В этом же файле будем
+# Параметры конфигурации exim определяются в Local/Makefile, который мы
+# создадим из файла конфигурации по умолчанию src/EDITME. В этом же файле будем
 # искать директивы для включения зависимостей и расширения функционала exim.
 # Например, если в системе установлен пакет linux-pam и мы хотим включить его
 # поддержку, раскомментируем строку SUPPORT_PAM=yes в src/EDITME
+sed -e 's|^BIN_DIR.*$|BIN_DIRECTORY=/usr/sbin|'    \
+    -e 's|^CONF.*$|CONFIGURE_FILE=/etc/exim.conf|' \
+    -e 's|^EXIM_USER.*$|EXIM_USER=exim|'           \
+    -e '/# USE_OPENSSL/s|^#||'                     \
+    src/EDITME > Local/Makefile || exit 1
 
-sed -e 's,^BIN_DIR.*$,BIN_DIRECTORY=/usr/sbin,'    \
-    -e 's,^CONF.*$,CONFIGURE_FILE=/etc/exim.conf,' \
-    -e 's,^EXIM_USER.*$,EXIM_USER=exim,'           \
-    -e '/# USE_OPENSSL/s,^#,,'                     \
-        src/EDITME > Local/Makefile || exit 1
-
-printf "\nUSE_GDBM = yes\nDBMLIB = -lgdbm\n" >> Local/Makefile
+printf "\nUSE_GDBM = yes\nDBMLIB = -lgdbm\n" >> Local/Makefile || exit 1
 
 make || exit 1
-# пакет не имеет набора тестов
+# Пакет не имеет набора тестов.
 make install DESTDIR="${TMP_DIR}"
 
 rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}
 
-# man-страница
+# Man-страница.
 install -v -m644 "doc/${PRGNAME}.8" "${TMP_DIR}${MAN}"
 
-# ссылка в /usr/sbin/
+# Ссылка в /usr/sbin/ для приложений, которым это необходимо (например, для
+# fcron), а сам exim принимает большинство параметров командной строки sendmail
 #    sendmail -> exim
-# для приложений, которым это необходимо (например, для fcron), а сам exim
-# принимает большинство параметров командной строки sendmail
 ln -sfv exim "${TMP_DIR}/usr/sbin/sendmail"
 
 install -v -d -m750 -o exim -g exim "${TMP_DIR}/var/spool/${PRGNAME}"
 
-# писать в каталог /var/mail могут все (он уже установлен в lfs, пакет
-# main-directory-tree)
+# Писать в каталог /var/mail могут все (он уже установлен в lfs, пакет
+# main-directory-tree).
 chmod -v a+wt /var/mail
 
-# конфиг /etc/aliases устанавливается во время установки пакета только если он
+# Конфиг /etc/aliases устанавливается во время установки пакета только если он
 # еще не существует. По умолчанию он полностью закомментирован. Создадим в нем
-# пару стандартных псевдонимов
+# пару стандартных псевдонимов.
 ALIASES="/etc/aliases"
 if ! grep -Eq '^postmaster:' "${TMP_DIR}${ALIASES}" &>/dev/null; then
     cat >> "${TMP_DIR}${ALIASES}" << "EOF"
@@ -94,7 +86,7 @@ MAILER-DAEMON: root
 EOF
 fi
 
-# установим скрипт для возможности автозагрузки exim при старте системы
+# Установим скрипт для возможности автозагрузки exim при старте системы.
 (
     cd /root/src/lfs/blfs-bootscripts || exit 1
     make install-exim DESTDIR="${TMP_DIR}"
@@ -109,7 +101,7 @@ if [ -f "${EXIM_CONF}" ]; then
     mv "${EXIM_CONF}" "${EXIM_CONF}.old"
 fi
 
-# остановим exim, если запущен
+# Остановим exim, если запущен.
 if pgrep -x exim &>/dev/null; then
     /etc/rc.d/init.d/exim stop
 fi

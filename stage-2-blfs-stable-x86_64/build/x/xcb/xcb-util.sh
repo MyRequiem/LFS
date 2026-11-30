@@ -11,7 +11,7 @@ PRGNAME="xcb-util"
 
 # Required:    libxcb
 # Recommended: no
-# Optional:    doxygen    (для создания документации)
+# Optional:    no
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                  || exit 1
@@ -26,7 +26,7 @@ mkdir -pv "${TMP_DIR}"
     ${XORG_CONFIG} || exit 1
 
 make || exit 1
-# пакет не имеет набора тестов
+# Пакет не имеет набора тестов.
 make install DESTDIR="${TMP_DIR}"
 
 rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}

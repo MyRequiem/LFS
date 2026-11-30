@@ -16,15 +16,9 @@ ARCH_NAME="libsoup"
 # Recommended: glib
 #              vala
 # Optional:    --- для тестов ---
-#              apache-httpd
 #              brotli
 #              curl
-#              python3-gi-docgen
 #              mit-kerberos-v5
-#              php                  (собранный с поддержкой xmlrpc-epi)
-#              samba
-#              sysprof              (https://wiki.gnome.org/Apps/Sysprof)
-#              wstest               (https://github.com/posener/wstest)
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh" || exit 1
@@ -51,20 +45,16 @@ find -L . \
 TMP_DIR="${BUILD_DIR}/package-${PRGNAME}-${VERSION}"
 mkdir -pv "${TMP_DIR}"
 
-# исправим несколько уязвимостей безопасности
-patch --verbose -Np1 -i \
-    "${SOURCES}/${ARCH_NAME}-${VERSION}-upstream_fixes-1.patch" || exit 1
-
-# исправим путь установки API документации
+# Исправим путь установки API документации.
 sed 's/apiversion/soup_version/' -i docs/reference/meson.build || exit 1
 
 mkdir build
 cd build || exit 1
 
-# не позволяем meson загружать любые дополнительные зависимости, которые не
-# установлены в системе
-#    --wrap-mode=nodownload
-meson setup                \
+# Не позволяем meson загружать любые дополнительные зависимости, которые не
+# установлены в системе.
+#    --wrap-mode=nofallback
+meson setup ..             \
     --prefix=/usr          \
     --buildtype=release    \
     --wrap-mode=nofallback \
@@ -72,8 +62,7 @@ meson setup                \
     -D gssapi=disabled     \
     -D sysprof=disabled    \
     -D tests=false         \
-    -D docs=disabled       \
-    .. || exit 1
+    -D docs=disabled || exit 1
 
 ninja || exit 1
 # ninja test

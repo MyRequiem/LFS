@@ -23,14 +23,14 @@ mkdir -pv "${TMP_DIR}"
 mkdir build
 cd build || exit 1
 
-cmake                              \
+cmake ..                           \
     -D CMAKE_INSTALL_PREFIX=/usr   \
     -D CMAKE_BUILD_TYPE=Release    \
     -D CMAKE_SKIP_INSTALL_RPATH=ON \
     -D SDL2COMPAT_STATIC=OFF       \
     -D SDL2COMPAT_TESTS=OFF        \
-    -W no-dev                      \
-    -G Ninja .. || exit 1
+    -W no-author                   \
+    -G Ninja || exit 1
 
 ninja || exit 1
 
@@ -38,7 +38,7 @@ DESTDIR="${TMP_DIR}" ninja install
 
 rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}
 
-# удалим статическую библиотеку
+# Удалим статическую библиотеку.
 rm -vf "${TMP_DIR}/usr/lib/libSDL2_test.a"
 
 source "${ROOT}/stripping.sh"      || exit 1
@@ -54,7 +54,7 @@ cat << EOF > "/var/log/packages/${PRGNAME}-${VERSION}"
 # hardware via OpenGL
 #
 # Home page: https://libsdl.org/
-# Download:  https://www.libsdl.org/release/${PRGNAME}-${VERSION}.tar.gz
+# Download:  https://mirror-hk.koddos.net/blfs/conglomeration/sdl/${PRGNAME}-${VERSION}.tar.gz
 #
 EOF
 

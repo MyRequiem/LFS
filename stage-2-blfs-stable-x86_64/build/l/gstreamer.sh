@@ -11,14 +11,10 @@ PRGNAME="gstreamer"
 # Required:    glib
 # Recommended: no
 # Optional:    gtk+3              (для генерации примеров)
-#              gsl                (для одного из тестов)
 #              libnsl
 #              libunwind
 #              rustc
-#              valgrind
-#              bash-completion    (https://github.com/scop/bash-completion/)
-#              python3-hotdoc     (https://pypi.org/project/hotdoc/)
-#              libdw              (https://sourceware.org/elfutils/)
+#              bash-completion
 
 ###
 # WARNINGS:
@@ -49,7 +45,7 @@ ninja || exit 1
 # ninja test
 DESTDIR="${TMP_DIR}" ninja install
 
-rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help}
+rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}
 
 source "${ROOT}/stripping.sh"      || exit 1
 source "${ROOT}/update-info-db.sh" || exit 1

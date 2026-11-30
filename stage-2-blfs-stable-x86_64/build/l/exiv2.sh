@@ -11,11 +11,7 @@ PRGNAME="exiv2"
 # Recommended: brotli
 #              curl
 #              inih
-# Optional:    libssh                       (https://www.libssh.org/)
-#              --- для документации ---
-#              doxygen
-#              graphviz
-#              libxslt
+# Optional:    libxslt
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                  || exit 1
@@ -27,7 +23,7 @@ mkdir -pv "${TMP_DIR}"
 mkdir build
 cd build || exit 1
 
-cmake                              \
+cmake ..                           \
     -D CMAKE_INSTALL_PREFIX=/usr   \
     -D CMAKE_BUILD_TYPE=Release    \
     -D EXIV2_ENABLE_VIDEO=yes      \
@@ -35,7 +31,7 @@ cmake                              \
     -D EXIV2_ENABLE_CURL=yes       \
     -D EXIV2_BUILD_SAMPLES=no      \
     -D CMAKE_SKIP_INSTALL_RPATH=ON \
-    -G Ninja .. || exit 1
+    -G Ninja || exit 1
 
 ninja || exit 1
 # ninja test

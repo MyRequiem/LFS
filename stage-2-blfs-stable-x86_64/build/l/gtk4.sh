@@ -17,33 +17,21 @@ ARCH_NAME="gtk"
 #              libxkbcommon
 #              pango
 #              python3-pygobject3
-#              wayland-protocols
 # Recommended: adwaita-icon-theme    (по умолчанию для некоторых ключей настроек gtk4)
-#              gst-plugins-bad       (собранный с libvpx)
 #              glslc
 #              gst-plugins-good      (собранный с libvpx, runtime)
 #              hicolor-icon-theme    (для тестов и для настроек по умолчанию)
 #              vulkan-loader
 #              glib
-# Optional:    avahi                 (для некоторых тестов)
-#              colord
-#              libcups или cups
+# Optional:    libcups или cups
 #              python3-docutils      (для сборки man-страниц)
-#              evince                (runtime, для среств просмотра печати)
-#              python3-gi-docgen     (для сборки документации)
 #              highlight             (используется gtk4-demo для подсветки синтаксиса исходного кода)
-#              libcloudproviders
 #              sassc
-#              tinysparql
-#              accesskit-c           (https://github.com/AccessKit/accesskit-c)
-#              cpdb                  (https://github.com/OpenPrinting/cpdb-libs)
-#              python3-pydbus        (https://pypi.org/project/pydbus/)
-#              sysprof               (https://wiki.gnome.org/Apps/Sysprof)
 
 ### Конфигурация ядра:
-#    CONFIG_UDMABUF=y    (если X11+<i3wm|LXQt> - данная опция в конфиге ядра
+#    CONFIG_UDMABUF=y    Если X11+<i3wm|LXQt> - данная опция в конфиге ядра
 #                           необязательна, разницы в выводе картинки на экран
-#                           не будет)
+#                           не будет.
 
 ### Конфигурация:
 #    /usr/share/gtk-4.0/settings.ini
@@ -78,30 +66,32 @@ mkdir -pv "${TMP_DIR}"
 mkdir build
 cd build || exit 1
 
-meson setup ..               \
-    --prefix=/usr            \
-    --buildtype=release      \
-    -D broadway-backend=true \
-    -D introspection=enabled \
-    -D vulkan=enabled        \
-    -D build-examples=false  \
-    -D build-tests=false || exit 1
+meson setup ..                  \
+    --prefix=/usr               \
+    --buildtype=release         \
+    --wrap-mode=nodownload      \
+    -D broadway-backend=true    \
+    -D introspection=enabled    \
+    -D man-pages=true           \
+    -D x11-backend=true         \
+    -D wayland-backend=false    \
+    -D win32-backend=false      \
+    -D macos-backend=false      \
+    -D media-gstreamer=disabled \
+    -D vulkan=disabled          \
+    -D build-examples=false     \
+    -D build-tests=false        \
+    -D build-testsuite=false || exit 1
 
 ninja || exit 1
 
 ###
-# Тесты проводятся в графической среде
-# если запущена сессия wayland, то вместо x11 указываем wayland
-#    --setup wayland
+# Тесты проводятся в графической среде.
 ###
-# sed "s@'oc'@& / 'gtk-4.22.3'@" -i ../docs/reference/meson.build
-# meson configure -D documentation=true || exit 1
-# ninja || exit 1
-# запуск тестов
 # env -u{GALLIUM_DRIVER,MESA_LOADER_DRIVER_OVERRIDE}              \
 #         LIBGL_ALWAYS_SOFTWARE=1 VK_LOADER_DRIVERS_SELECT='lvp*' \
 #             dbus-run-session meson test --setup x11             \
-#                                         --no-suite=headless'
+#                                         --no-suite=headless
 
 DESTDIR="${TMP_DIR}" ninja install
 

@@ -10,20 +10,16 @@ PRGNAME="gegl"
 # Required:    babl
 #              json-glib
 # Recommended: glib
-#              graphviz
 #              python3-pygments
 #              python3-pygobject3
-# Optional:    python3-asciidoc
-#              cairo
+# Optional:    cairo
 #              ffmpeg
 #              gdk-pixbuf
 #              gexiv2
-#              gtk-doc
 #              jasper
 #              lcms2
 #              libraw
 #              librsvg
-#              libspiro
 #              libtiff
 #              libwebp
 #              luajit
@@ -33,16 +29,7 @@ PRGNAME="gegl"
 #              sdl2-compat
 #              v4l-utils
 #              vala
-#              lensfun             (https://lensfun.github.io/)
-#              libnsgif            (https://www.netsurf-browser.org/projects/libnsgif/)
-#              libumfpack          (https://people.engr.tamu.edu/davis/suitesparse.html)
-#              maxflow             (https://github.com/gerddie/maxflow)
-#              mrg                 (https://github.com/hodefoting/mrg/releases)
-#              opencl              (https://www.khronos.org/opencl/) для тестов
-#              openexr             (https://www.openexr.com/)
-#              poly2tri-c          (https://github.com/KyleLink/poly2tri-c)
-#              source-highlight    (https://www.gnu.org/software/src-highlite/)
-#              w3m                 (https://w3m.sourceforge.net/)
+#              w3m
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                  || exit 1
@@ -52,7 +39,7 @@ TMP_DIR="${BUILD_DIR}/package-${PRGNAME}-${VERSION}"
 mkdir -pv "${TMP_DIR}"
 MAJ_VERSION="$(echo "${VERSION}" | cut -d . -f 1,2)"
 
-# при обновлении пакета на более позднюю версию, необходимо удалить библиотеку
+# При обновлении пакета на более позднюю версию, необходимо удалить библиотеку
 # vector-fill.so
 rm -f "/usr/lib/${PRGNAME}-${MAJ_VERSION}/vector-fill.so"
 

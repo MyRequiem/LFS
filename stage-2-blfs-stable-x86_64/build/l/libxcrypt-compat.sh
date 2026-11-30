@@ -53,7 +53,7 @@ source "${ROOT}/unpack_source_archive.sh" "${ARCH_NAME}" || exit 1
 TMP_DIR="${BUILD_DIR}/package-${PRGNAME}-${VERSION}"
 mkdir -pv "${TMP_DIR}/usr/lib"
 
-# исправим сборку с glibc >=2.43
+# Исправим сборку с glibc >=2.43
 sed -i '/strchr/s/const//' lib/crypt-{sm3,gost}-yescrypt.c || exit 1
 
 ./configure                      \
@@ -75,8 +75,8 @@ cat << EOF > "/var/log/packages/${PRGNAME}-${VERSION}"
 #
 # The Libxcrypt package contains a library for one-way hashing of passwords.
 #
-# Home page: https://github.com/besser82/${PRGNAME}/
-# Download:  https://github.com/besser82/${PRGNAME}/releases/download/v${VERSION}/${PRGNAME}-${VERSION}.tar.xz
+# Home page: https://github.com/besser82/${ARCH_NAME}/
+# Download:  https://github.com/besser82/${ARCH_NAME}/releases/download/v${VERSION}/${ARCH_NAME}-${VERSION}.tar.xz
 #
 EOF
 

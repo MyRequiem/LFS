@@ -11,19 +11,12 @@ ARCH_NAME="libsoup"
 # Required:    glib-networking
 #              libpsl
 #              libxml2
-#              nghttp2
 # Recommended: glib
 #              vala
 # Optional:    --- для тестов ---
-#              apache-httpd
 #              brotli
-#              curl                 (для тестов)
-#              python3-gi-docgen
+#              curl
 #              mit-kerberos-v5
-#              php                  (собранный с поддержкой xmlrpc-epi)
-#              samba
-#              sysprof              (https://wiki.gnome.org/Apps/Sysprof)
-#              wstest               (https://github.com/posener/wstest)
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh" || exit 1
@@ -53,15 +46,14 @@ mkdir -pv "${TMP_DIR}"
 mkdir build
 cd build || exit 1
 
-meson setup             \
+meson setup ..          \
     --prefix=/usr       \
     --buildtype=release \
     -D vapi=enabled     \
     -D gssapi=disabled  \
     -D sysprof=disabled \
     -D tests=false      \
-    -D gtk_doc=false    \
-    .. || exit 1
+    -D gtk_doc=false || exit 1
 
 ninja || exit 1
 # ninja test

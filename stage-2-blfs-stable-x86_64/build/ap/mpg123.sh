@@ -4,15 +4,14 @@ PRGNAME="mpg123"
 
 ### mpg123 (a command-line mp3 player)
 # Консольный MP3-плеер - один из самых быстрых и надежных инструментов для
-# воспроизведения музыки в формате MP3.
+# воспроизведения музыки в формате MP3. В состав входит libmpg123.so -
+# высокопроизводительная и очень точная библиотека для декодирования аудио в
+# формате MP3.
 
 # Required:    no
 # Recommended: alsa-lib
 # Optional:    pulseaudio
 #              sdl2-compat
-#              jack         (https://jackaudio.org/)
-#              openal       (https://openal.org/)
-#              portaudio    (https://www.portaudio.com/)
 
 ROOT="/root/src/lfs"
 source "${ROOT}/check_environment.sh"                  || exit 1

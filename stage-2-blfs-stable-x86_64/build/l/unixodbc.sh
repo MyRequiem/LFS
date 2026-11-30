@@ -10,7 +10,7 @@ ARCH_NAME="unixODBC"
 
 # Required:    no
 # Recommended: no
-# Optional:    minisql    (https://hughestech.com.au/products/msql/)
+# Optional:    no
 
 ### Конфигурация
 #    /etc/unixODBC/*
@@ -28,7 +28,7 @@ autoreconf -fiv || exit 1
     --sysconfdir=/etc/unixODBC || exit 1
 
 make || exit 1
-# пакет не имеет набора тестов
+# Пакет не имеет набора тестов.
 make install DESTDIR="${TMP_DIR}"
 
 rm -rf "${TMP_DIR}/usr/share"/{doc,gtk-doc,help,licenses}
