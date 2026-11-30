@@ -108,7 +108,6 @@ systemd код, чтобы он не искал лишние библиотек�
 [4]: https://raw.githubusercontent.com/MyRequiem/LFS/master/stage-2-blfs-stable-x86_64/imgs/002.png
 [5]: https://raw.githubusercontent.com/MyRequiem/LFS/master/stage-2-blfs-stable-x86_64/imgs/003.png
 [6]: https://raw.githubusercontent.com/MyRequiem/LFS/master/stage-2-blfs-stable-x86_64/imgs/004.png
-[10]: https://raw.githubusercontent.com/MyRequiem/LFS/master/stage-2-blfs-stable-x86_64/imgs/008.jpg
 [11]: https://www.gnu.org/software/gcc/
 [12]: https://www.gnu.org/software/libc/
 [13]: https://www.gnu.org/software/binutils/

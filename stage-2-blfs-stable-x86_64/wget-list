@@ -27,7 +27,6 @@ https://github.com/seccomp/libseccomp/releases/download/v2.6.1/libseccomp-2.6.1.
 https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.13.tar.xz
 https://github.com/rockdaboot/libpsl/releases/download/0.23.3/libpsl-0.23.3.tar.gz
 https://mirror.yandex.ru/mirrors/gnu/wget/wget-1.25.0.tar.gz
-https://sysstat.github.io/sysstat-packages/sysstat-12.8.0.tar.xz
 https://downloads.sourceforge.net/project/net-tools/net-tools-2.10.tar.xz
 https://ftp.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-10.5p1.tar.gz
 https://www.gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.61.tar.bz2
@@ -51,7 +50,7 @@ https://www.kernel.org/pub/software/network/iw/iw-6.17.tar.xz
 https://sources.voidlinux.org/wpa_supplicant-2.12/wpa_supplicant-2.12.tar.gz
 https://github.com/libevent/libevent/releases/download/release-2.1.13-stable/libevent-2.1.13-stable.tar.gz
 https://www.tortall.net/projects/yasm/releases/yasm-1.3.0.tar.gz
-https://github.com/tmux/tmux/releases/download/3.7c/tmux-3.7c.tar.gz
+https://github.com/tmux/tmux/releases/download/3.8/tmux-3.8.tar.gz
 https://download.gnome.org/sources/libxml2/2.15/libxml2-2.15.4.tar.xz
 https://download.gnome.org/sources/libxslt/1.1/libxslt-1.1.45.tar.xz
 https://github.com/libusb/libusb/releases/download/v1.0.30/libusb-1.0.30.tar.bz2
@@ -103,8 +102,8 @@ https://cpan.metacpan.org/authors/id/E/ET/ETHER/File-ShareDir-Install-0.14.tar.g
 https://cpan.metacpan.org/authors/id/R/RE/REHSACK/File-ShareDir-1.118.tar.gz
 https://www.cpan.org/authors/id/T/TO/TODDR/XML-Parser-2.59.tar.gz
 https://deb.debian.org/debian/pool/main/a/archivemount/archivemount_1b.orig.tar.gz
-https://github.com/rclone/rclone/releases/download/v1.75.1/rclone-v1.75.1-linux-amd64.deb
-https://github.com/vifm/vifm/releases/download/v0.14.4/vifm-0.14.4.tar.bz2
+https://github.com/rclone/rclone/releases/download/v1.76.0/rclone-v1.76.0-linux-amd64.deb
+https://github.com/vifm/vifm/releases/download/v0.14.5/vifm-0.14.5.tar.bz2
 https://github.com/MyRequiem/pytrash/archive/1.1.5/pytrash-1.1.5.tar.gz
 https://www.kernel.org/pub/software/scm/git/git-2.55.0.tar.xz
 https://www.kernel.org/pub/software/scm/git/git-manpages-2.55.0.tar.xz
@@ -500,7 +499,7 @@ https://github.com/lsof-org/lsof/releases/download/4.99.7/lsof-4.99.7.tar.gz
 https://www.python.org/ftp/python/3.14.7/Python-3.14.7.tar.xz
 https://www.linuxfromscratch.org/patches/blfs/13.1/Python-3.14.7-openssl_4-1.patch
 https://www.python.org/ftp/python/doc/3.14.7/python-3.14.7-docs-html.tar.bz2
-https://github.com/vim/vim/archive/v9.2.1355/vim-9.2.1355.tar.gz
+https://github.com/vim/vim/archive/v9.2.1434/vim-9.2.1434.tar.gz
 https://github.com/universal-ctags/ctags/releases/download/v6.2.1/universal-ctags-6.2.1.tar.gz
 https://files.pythonhosted.org/packages/source/p/psutil/psutil-7.2.2.tar.gz
 https://mirror.yandex.ru/mirrors/redcorelinux/amd64/distfiles-next/hddtemp-0.3-beta15.tar.bz2

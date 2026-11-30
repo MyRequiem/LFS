@@ -1,3 +1,15 @@
++==========================+
+[30.11.2026]
+* BLFS: Released version 13.1.
+*   This release features Linux kernel 7.1.12.
+*   Toolchain components include GCC 16.2.0, Glibc 2.44, and Binutils 2.47.
++==========================+
+[30.11.2026]
+* BLFS: Upgraded the tmux package from 3.7c to 3.8.
+* BLFS: Upgraded the rclone package from 1.75.1 to 1.76.0.
+* BLFS: Upgraded the vifm package from 0.14.4 to 0.14.5.
+* BLFS: Upgraded the vim package from 9.2.1355 to 9.2.1434.
+* BLFS: Removed the sysstat package.
 [29.11.2026]
 * BLFS: Removed the LXQt Desktop Environment.
 * BLFS: Removed the conky package.

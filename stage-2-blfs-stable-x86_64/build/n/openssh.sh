@@ -12,7 +12,6 @@ PRGNAME="openssh"
 #              Graphical Environments
 #              mit-kerberos-v5
 #              net-tools                (runtime)
-#              sysstat                  (runtime)
 
 ### Конфиги:
 #    /etc/ssh/ssh_config

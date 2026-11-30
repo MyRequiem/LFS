@@ -21,7 +21,6 @@ at-spi2-core                            gtk+3, qt5-components, atkmm22
 atkmm22                                 gtkmm3
 babl                                    gegl
 bash-completion                         elogind, gstreamer
-bibtex
 bind-utils                              mit-kerberos-v5
 boost                                   highlight, libsigc++2, libsigc++3, cairomm114, cairomm118, swig, poppler
 brave-origin
@@ -35,7 +34,6 @@ cargo-c                                 librsvg
 cbindgen                                mesa
 clipmenu                                dmenu
 clipnotify                              clipmenu
-clisp
 cmake                                   libssh2, llvm, json-c, libjpeg-turbo, rustc, graphite2, libtiff, libdrm, spirv-headers, spirv-tools, vulkan-headers, vulkan-loader, glslang, freeglut, sdl3, sdl2-compat, x265, brotli, libaom, glslc, utfcpp, taglib, faad2, double-conversion, jasper, abseil-cpp, protobuf, extra-cmake-modules, openjpeg, libptytty, libyajl, cxxopts, exiv2, uchardet, fmt, android-tools, fast-float, simdutf, c-ares, slop, maim, gpgmepp, poppler, rpm
 cpio                                    openjdk, openoffice
 cracklib                                libpwquality, mit-kerberos-v5
@@ -360,7 +358,6 @@ python3-trove-classifiers               python3-hatchling
 python3-urlgrabber                      virt-manager
 python3-urllib3                         python3-requests
 python3-vcs-versioning                  python3-setuptools-scm
-python3-xmlschema
 python3-zipp                            python3-importlib-metadata
 pytrash
 qemu                                    libvirt
@@ -393,7 +390,6 @@ sshfs                                   vifm
 startup-notification                    rxvt-unicode, i3
 sudo                                    python3-setuptools-scm
 swig                                    dtc
-sysstat                                 openssh
 taglib                                  gst-plugins-good, vlc
 time
 tk                                      git, ruby, python3

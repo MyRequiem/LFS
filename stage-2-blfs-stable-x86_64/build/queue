@@ -31,7 +31,6 @@ n/gnutls.sh
 # Пакет libpsl перед обновлением/переустановкой НЕ удалять.
 l/libpsl.sh
 n/wget.sh
-ap/sysstat.sh
 n/net-tools.sh
 n/openssh.sh
 n/libgpg-error.sh
