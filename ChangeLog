@@ -1,3 +1,7 @@
+[01.12.2026]
+* BLFS: Upgraded the google-chrome package from 158.0.8127.36 to 158.0.8127.88.
+* BLFS: Upgraded the brave-origin package from 1.99.57 to 1.100.59.
+* BLFS: Upgraded the zen-browser package from 1.24.2b to 1.25b.
 +==========================+
 [30.11.2026]
 * BLFS: Released version 13.1.
