@@ -1,3 +1,8 @@
+[16.12.2026]
+* BLFS: Upgraded the android-tools package from 37.0.0p1 to 37.0.1.
+* BLFS: Upgraded the zen-browser package from 1.25.1b to 1.26b.
+* BLFS: Upgraded the google-chrome package from 158.0.8127.107 to 159.0.8154.107.
+* BLFS: Upgraded the brave-origin package from 1.100.62 to 1.101.63.
 [06.12.2026]
 * BLFS: Upgraded the google-chrome package from 158.0.8127.88 to 158.0.8127.107.
 * BLFS: Upgraded the zen-browser package from 1.25b to 1.25.1b.
