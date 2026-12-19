@@ -1,3 +1,5 @@
+[19.12.2026]
+* BLFS: Upgraded the pytrash package from 1.1.5 to 2.0.0.
 [16.12.2026]
 * BLFS: Upgraded the android-tools package from 37.0.0p1 to 37.0.1.
 * BLFS: Upgraded the zen-browser package from 1.25.1b to 1.26b.
