@@ -10,6 +10,8 @@ main-directory-tree.sh
 #    check-system-health
 #    find-new-config
 #    find-orphans
+#    lddd
+#    lddh
 #    remove-la-files.sh
 #    removepkg
 #    syshealth-utils-menu

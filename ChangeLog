@@ -1,3 +1,5 @@
+[30.12.2026]
+* LFS: Upgraded the syshealth-utils package from 1.0.3 to 1.1.0.
 [19.12.2026]
 * BLFS: Upgraded the pytrash package from 1.1.5 to 2.0.0.
 [16.12.2026]
@@ -358,7 +360,7 @@
 * BLFS: Upgraded the gnupg package from 2.5.18 to 2.5.21.
 * BLFS: Upgraded the openldap package from 2.6.12 to 2.7.0.
 * BLFS: Upgraded the libarchive package from 3.8.6 to 3.8.9.
-* LFS: Upgraded the syshealth-utils package to 1.0.3.
+* LFS: Upgraded the syshealth-utils package from 1.0.2 to 1.0.3.
 * LFS: Upgraded the python3 package from 3.14.4 to 3.14.7.
 * LFS: Added the mpdecimal package (v4.0.1).
 * LFS: Upgraded the sqlite package from 3.51.3 to 3.53.4.

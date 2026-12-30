@@ -35,12 +35,14 @@ CONFIG_PATH = os.path.expanduser(CONFIG)
 # These are the default menu items.
 # Format: "<Name shown in menu> | <actual terminal command to run>".
 DEFAULT_CONFIG = f"""Edit {CONFIG} | vim {CONFIG}
-Check System Dependencies | check-system-deps
-Check System Health | check-system-health
-Find Orphans | find-orphans
-Find New/Old Configs | find-new-config
-Check RC Duplicates | check-rc-duplicates
-Remove .la Files | remove-la-files.sh
+Check System Dependencies (check-system-deps) | check-system-deps
+Check System Health (check-system-health) | check-system-health
+Find Orphans (find-orphans) | find-orphans
+List Binary Dependencies (lddd) | lddd
+Find Reverse Package Dependencies (lddh) | lddh
+Find New/Old Configs (find-new-config) | find-new-config
+Check RC Duplicates (check-rc-duplicates) | check-rc-duplicates
+Remove .la Files (remove-la-files.sh) | remove-la-files.sh
 
 # vim:ft=conf"""
 

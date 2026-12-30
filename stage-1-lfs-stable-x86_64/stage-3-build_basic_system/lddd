@@ -1,0 +1,23 @@
+#! /bin/bash
+
+# lddd - Direct Shared Library Dependency Resolver
+#
+# Description:
+#    A lightweight wrapper around ldd that inspects an ELF binary or shared
+#    object and outputs a sorted, deduplicated list of resolved absolute paths
+#    to its required shared libraries.
+#
+# Purpose:
+#    Designed to simplify dependency auditing, package creation, and
+#    troubleshooting in Linux From Scratch (LFS) environments by stripping away
+#    memory addresses, virtual dynamic shared objects (linux-vdso), and
+#    formatting noise.
+
+read -erp "Target binary path: " BIN
+
+if [[ ! -f "${BIN}" ]]; then
+    echo "Error: File not found: ${BIN}" >&2
+    exit 1
+fi
+
+ldd "${BIN}" 2>/dev/null | awk '/=> \// {print $3}' | sort -u

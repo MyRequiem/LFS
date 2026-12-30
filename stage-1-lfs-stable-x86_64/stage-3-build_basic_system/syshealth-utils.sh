@@ -1,10 +1,10 @@
 #! /bin/bash
 
 PRGNAME="syshealth-utils"
-VERSION="1.0.3"
+VERSION="1.1.0"
 
 #
-# Version: 1.0.0 [25.03.2026]
+# Version: 1.1.0 [30.12.2026]
 # Author:  MyRequiem <mrvladislavovich@gmail.com>
 #
 
@@ -12,15 +12,7 @@ VERSION="1.0.3"
 # Комплексная проверка состояния LFS-системы.
 #
 # Состав пакета (Python и Bash скрипты):
-#    check-rc-duplicates
-#    check-system-deps
-#    check-system-health
-#    find-new-config
-#    find-orphans
-#    remove-la-files.sh
-#    removepkg
 #
-###
 # --------------------
 # check-rc-duplicates
 # --------------------
@@ -152,6 +144,52 @@ VERSION="1.0.3"
 #       /usr/bin/000_asdf.sh
 ###
 # --------------------
+# lddd
+# --------------------
+#    Интерактивная обертка над ldd для быстрого просмотра прямых зависимостей
+#    ELF-бинарников и разделяемых библиотек (.so). Отфильтровывает адреса
+#    памяти, виртуальные объекты (linux-vdso) и лишнее форматирование, выводя
+#    только отсортированный список уникальных абсолютных путей к необходимым
+#    библиотекам.
+#
+#    Поведение:
+#       Запуск утилиты:
+#       $ lddd
+#       Target binary path: /usr/bin/git
+#       /usr/lib/libc.so.6
+#       /usr/lib/libpcre2-8.so.0
+#       /usr/lib/libz.so.1
+#
+#    Утилита интерактивно запрашивает путь к целевому файлу (с поддержкой
+#    автодополнения по Tab). Если указанный файл не найден, выводится сообщение
+#    об ошибке и скрипт завершается с кодом 1.
+###
+# --------------------
+# lddh
+# --------------------
+#    Интерактивная утилита для поиска обратных зависимостей пакетов (аналог
+#    sbbdep --whoneeds для LFS). Определяет все разделяемые библиотеки (.so),
+#    входящие в состав указанного пакета, сканирует исполняемые ELF-файлы и
+#    библиотеки в системе с помощью readelf -d (учитывая только прямые
+#    NEEDED-связи) и выводит отсортированный список пакетов, которым требуются
+#    эти библиотеки.
+#
+#    Поведение:
+#       Запуск утилиты:
+#       $ lddh
+#       /var/log/packages$ Package: mesa-26.2.3
+#       brave-origin-1.101.63
+#       coreutils-9.11
+#       fltk-1.3.11
+#       ...
+#       xorg-server-21.1.25
+#
+#    Утилита переходит в каталог /var/log/packages и интерактивно запрашивает
+#    имя пакета (с поддержкой автодополнения по Tab). Если пакет не найден,
+#    выводится сообщение об ошибке и скрипт завершается с кодом 1. Если пакет
+#    не содержит .so-библиотек, скрипт завершается без вывода.
+###
+# --------------------
 # remove-la-files.sh
 # --------------------
 #    Находит и перемещает файлы архивов libtool (.la) в директорию
@@ -200,13 +238,15 @@ VERSION="1.0.3"
 #    === LFS System Health Utils ===
 #
 #      > 1) Edit ~/.syshealth-utils-rc
-#        2) Check System Dependencies
-#        3) Check System Health
-#        4) Find Orphans
-#        5) Find New/Old Configs
-#        6) Check RC Duplicates
-#        7) Remove .la Files
-#        8) Exit
+#        2) Check System Dependencies (check-system-deps)
+#        3) Check System Health (check-system-health)
+#        4) Find Orphans (find-orphans)
+#        5) List Binary Dependencies (lddd)
+#        6) Find Reverse Package Dependencies (lddh)
+#        7) Find New/Old Configs (find-new-config)
+#        8) Check RC Duplicates (check-rc-duplicates)
+#        9) Remove .la Files (remove-la-files.sh)
+#        10) Exit
 ###
 
 source "/check_environment.sh" || exit 1
@@ -217,6 +257,8 @@ check-system-deps \
 check-system-health \
 find-new-config \
 find-orphans \
+lddd \
+lddh \
 remove-la-files.sh \
 removepkg \
 syshealth-utils-menu \
@@ -246,25 +288,31 @@ cat << EOF > "/var/log/packages/${PRGNAME}-${VERSION}"
 #
 # Included tools:
 #    * check-rc-duplicates  - Finds duplicate or broken runlevel links in the
-#                               /etc/rc.d/rcX.d/
+#                             /etc/rc.d/rcX.d/
 #    * check-system-deps    - Verifies ELF binary dependencies via ldd.
 #    * check-system-health  - Validates files against package logs.
 #    * find-new-config      - Searches for .new and .old configuration files in
-#                               the /etc directory.
-#    * find-orphans         - Scans for files and directories not tracked by the
-#                               package manager. Cross-references the live
-#                               filesystem against installed package logs in
-#                               /var/log/packages.
+#                             the /etc directory.
+#    * find-orphans         - Scans for files and directories not tracked by
+#                             the package manager. Cross-references the live
+#                             filesystem against installed package logs in
+#                             /var/log/packages.
+#    * lddd                 - Lists unique, resolved shared library paths for a
+#                             given ELF binary.
+#    * lddh                 - Lists installed packages that directly depend on
+#                             shared libraries provided by a given package.
 #    * remove-la-files.sh   - Strips libtool archives (.la) from the system.
 #    * removepkg            - Properly uninstalls packages from the system.
-#    * syshealth-utils-menu - Provides a simple text menu to easily launch
-#                                 any of the utilities listed above.
+#    * syshealth-utils-menu - Provides a simple text menu to easily launch any
+#                             of the utilities listed above.
 #
 /usr/sbin/check-rc-duplicates
 /usr/sbin/check-system-deps
 /usr/sbin/check-system-health
 /usr/sbin/find-new-config
 /usr/sbin/find-orphans
+/usr/sbin/lddd
+/usr/sbin/lddh
 /usr/sbin/remove-la-files.sh
 /usr/sbin/removepkg
 /usr/sbin/syshealth-utils-menu

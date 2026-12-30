@@ -1,0 +1,69 @@
+#! /bin/bash
+
+# lddh - Reverse Package Dependency Resolver
+#
+# Description:
+#    An interactive utility that prompts for an installed package name from
+#    /var/log/packages, extracts all shared libraries (.so) provided by it, and
+#    scans the system for ELF binaries and shared objects directly linked
+#    against them. Outputs a sorted, deduplicated list of dependent packages.
+#
+# Purpose:
+#    Acts as a lightweight "whoneeds" tool for Linux From Scratch (LFS)
+#    systems, helping identify which installed packages require rebuilding or
+#    might break before upgrading or removing a library package.
+#
+
+cd /var/log/packages || exit 1
+read -erp "/var/log/packages$ Package: " PKG
+
+if [[ ! -f "${PKG}" ]]; then
+    echo "Error: Package not found: ${PKG}" >&2
+    exit 1
+fi
+
+PKG="/var/log/packages/${PKG}"
+
+# Extract unique shared library (.so) filenames provided by the target package.
+LIBS=$(/usr/bin/grep -v '^#' "${PKG}" | \
+    /usr/bin/grep -oE '[^/[:space:]]+\.so(\.[0-9]+)*([[:space:]]|$)' | \
+    awk '{print $1}' | sort -u)
+
+[ -z "${LIBS}" ] && exit 0
+
+# Find all system ELF executables and shared libraries (including
+# non-executable .so files under /opt) directly linked against the extracted
+# libraries.
+find /usr/bin /usr/sbin /usr/lib /usr/libexec /opt \
+    \( -path '*/share'   -o \
+       -path '*/include' -o \
+       -path '*/src' \
+    \) \
+       -prune -o -type f \
+    \( -executable \
+      -o -name '*.so*' \
+    \) -print0 2>/dev/null | \
+xargs -0 -r -n 100 env LC_ALL=C readelf -d 2>/dev/null | \
+awk '
+    NR==FNR { LIBS[$0]=1; next }
+    /^File: / { f=$0; sub(/^File: /, "", f) }
+    /NEEDED/ {
+        lib=$0
+        sub(/^.*\[/, "", lib)
+        sub(/\].*$/, "", lib)
+        if (f != "" && (lib in LIBS)) print f
+}' <(echo "${LIBS}") - | sort -u | awk '
+    NR==FNR { files[$0]=1; next }
+    {
+        line=$0
+        sub(/[[:space:]].*$/, "", line)
+        if (line in files) {
+            pkg=FILENAME
+            sub(/^.*\//, "", pkg)
+            pkgs[pkg]=1
+        }
+    }
+    END {
+        for (p in pkgs) print p
+    }
+' - /var/log/packages/* | /usr/bin/grep -vxF "${PKG##*/}" | sort -u
