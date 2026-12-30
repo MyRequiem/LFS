@@ -1,3 +1,7 @@
+[31.12.2026]
+* BLFS: Upgraded the google-chrome package from 159.0.8154.107 to 159.0.8154.112.
+* BLFS: Upgraded the brave-origin package from 1.101.63 to 1.101.68.
+* BLFS: Upgraded the zen-browser package from 1.26b to 1.28b.
 [30.12.2026]
 * LFS: Upgraded the syshealth-utils package from 1.0.3 to 1.1.0.
 [19.12.2026]
