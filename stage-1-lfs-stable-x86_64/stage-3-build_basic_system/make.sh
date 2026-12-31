@@ -14,8 +14,12 @@ TMP_DIR="/tmp/pkg-${PRGNAME}-${VERSION}"
 rm -rf "${TMP_DIR}"
 mkdir -pv "${TMP_DIR}"
 
-./configure \
-    --prefix=/usr || exit 1
+# Отключаем поддержку Guile, чтобы при пересборке на живой системе configure не
+# цеплял опциональные зависимости из BLFS: guile, gc и libunistring.
+#    --without-guile
+./configure       \
+    --prefix=/usr \
+    --without-guile || exit 1
 
 make || make -j1 || exit 1
 

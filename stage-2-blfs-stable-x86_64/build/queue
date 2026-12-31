@@ -78,7 +78,6 @@ l/boost.sh
 ap/highlight.sh
 l/lzo.sh
 l/libarchive.sh
-# Перед обновлением/переустановкой пакет gc НЕ удалять.
 d/gc.sh
 n/w3m.sh
 # === Документация, XML, SGML, man ====
