@@ -45,9 +45,13 @@ mkdir -pv "${TMP_DIR}/etc/pam.d"
 mkdir build
 cd build || exit 1
 
+# Отключаем NIS/YP в pam_unix, чтобы не линковался с libtirpc и libnsl при
+# пересборке на живой системе.
+#    -D nis=disabled
 meson setup ..          \
     --prefix=/usr       \
     --buildtype=release \
+    -D nis=disabled     \
     -D docdir="/usr/share/doc/${PRGNAME}-${VERSION}" || exit 1
 
 ninja || exit 1
